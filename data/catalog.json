@@ -1,0 +1,5672 @@
+{
+  "products": [
+    {
+      "Product ID": "P001",
+      "Brand": "Wardah",
+      "Product Name": "CRYSTAL SECRET MELTING MILK CLEANSER",
+      "Product Category": "Skincare",
+      "Product Routine": "First Cleanser",
+      "Concern": "Dark Spot",
+      "Skin Type": "Normal to Dry",
+      "Finish": null,
+      "Hero Ingredient": "Edelweis Extract, Natural AHA, PHA, Watery milk texture",
+      "Selling Point": "1. Tekstur susu yang terasa ringan\n 2. Butiran oil yang mampu bersihkan makeup, kotoran dan debu di wajah\n 3. Natural AHA, PHA dan Edelweis Extract untuk kulit bersih, lembab dan cerah sebening kristal",
+      "How to Use": "Dipakai sebelum menggunakan sabun cuci muka",
+      "Image": null,
+      "image": "assets/products/P001.jpg"
+    },
+    {
+      "Product ID": "P002",
+      "Brand": "Wardah",
+      "Product Name": "CRYSTAL SECRET MICELLAR CLEANSING GEL",
+      "Product Category": "Skincare",
+      "Product Routine": "First Cleanser",
+      "Concern": "Dark Spot",
+      "Skin Type": "Normal to Oily",
+      "Finish": null,
+      "Hero Ingredient": "Edelweis Extract, Natural AHA, PHA",
+      "Selling Point": "1. Tekstur gel dan sustainable moistbeads\n 2. Membersihkan wajah dengan menyeluruh dan tetap lembab\n 3. Natural AHA, PHA dan Edelweis Extract untuk kulit bersih, lembab dan cerah sebening kristal",
+      "How to Use": "Dipakai sebelum menggunakan sabun cuci muka",
+      "Image": null,
+      "image": "assets/products/P002.jpg"
+    },
+    {
+      "Product ID": "P003",
+      "Brand": "Wardah",
+      "Product Name": "CRYSTAL SECRET EXFOLIATING TONER WITH NATURAL AHA + PHA",
+      "Product Category": "Skincare",
+      "Product Routine": "Toner",
+      "Concern": "Dark Spot",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Edelweis Extract, Natural AHA, PHA, Allantoin",
+      "Selling Point": "1. Mengeksfoliasi sel kulit mati dengan lembut\n 2. Mencerahkan\n 3. Meratakan warna kulit wajah\n 4. Menenangkan\n 5. Menghaluskan tekstur kulit",
+      "How to Use": "Lakukan penggunaan bertahap terutama untuk kulit yang sensitif. Jika benar-benar pemula, penggunaan dapat dilakukan 1x dalam dua minggu, kemudian ketika kulit sudah mulai beradaptasi penggunaan dapat meningkat, gunakan sebanyak 1-2x dalam seminggu",
+      "Image": null,
+      "image": "assets/products/P003.jpg"
+    },
+    {
+      "Product ID": "P004",
+      "Brand": "Wardah",
+      "Product Name": "CRYSTAL SECRET PURE TREATMENT ESSENCE",
+      "Product Category": "Skincare",
+      "Product Routine": "Essence",
+      "Concern": "Dark Spot",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Edelweis Extract, Alpha Arbutin, Niacinamide",
+      "Selling Point": "1. Mencerahkan\n 2. Menghdirasi kulit\n 3. Membantu penyerapan nutrisi produk skincare secara optimal",
+      "How to Use": "Dipakai seteah menggunakan toner",
+      "Image": null,
+      "image": "assets/products/P004.jpg"
+    },
+    {
+      "Product ID": "P005",
+      "Brand": "Wardah",
+      "Product Name": "CRYSTAL SECRET EYES DARK CIRCLE CORRECTOR",
+      "Product Category": "Skincare",
+      "Product Routine": "Eye Cream",
+      "Concern": "Dark Spot",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Edelweis Extract, Alpha Arbutin, Niacinamide, Adenosine",
+      "Selling Point": "1. Mencerahkan lingkaran mata dan kantung mata yang hitam\n 2. Menghaluskan tekstur kulit\n 3. Mencerahkan noda hitam\n 4. Memudarkan bekas jerawat",
+      "How to Use": "Gunakan eye cream setelah menggunakan toner dan sebelum moisturizer. Gunakan hanya sebesar biji jagung, karena pemakaian yang terlalu banyak justru membuat kulit terlalu kencang dan menyebabkan keriput.",
+      "Image": null,
+      "image": "assets/products/P005.jpg"
+    },
+    {
+      "Product ID": "P006",
+      "Brand": "Wardah",
+      "Product Name": "CRYSTAL SECRET FOAMING CLEANSER WITH NATURAL AHA + PHA",
+      "Product Category": "Skincare",
+      "Product Routine": "Facial Wash",
+      "Concern": "Dark Spot",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "AHA, PHA dan Edelweis Extract",
+      "Selling Point": "1. Tekstur gel dengan sustainable moistbeads\n 2. Bersihkan minyak, kotoran dan debu di wajah dengan lembut\n 3. Natural AHA, PHA yang mampu mengangkat sel kulit mati untuk wajah cerah sebening kristal",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P006.jpg"
+    },
+    {
+      "Product ID": "P007",
+      "Brand": "Wardah",
+      "Product Name": "CRYSTAL SECRET DAY MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Hyperpigmetasi\n\nUneven skin tone",
+      "Skin Type": "Normal to Dry",
+      "Finish": null,
+      "Hero Ingredient": "Edelweis Extract, Alpha Arbutin, Niacinamide, SPF 35 PA+++",
+      "Selling Point": "1. Mencerahkan \n 2. Memudarkan darkspot\n 3. Memudarkan bekas jerawat\n 4. Meratakan warna kulit\n 5. Tekstur cream yang cepat meresap\n 6. SPF 35+++ melindungi kulit dari radikal bebas sinar UVA/UVB",
+      "How to Use": "Dipakai di pagi/siang hari",
+      "Image": null,
+      "image": "assets/products/P007.jpg"
+    },
+    {
+      "Product ID": "P008",
+      "Brand": "Wardah",
+      "Product Name": "CRYSTAL SECRET DAY GEL",
+      "Product Category": "Skincare",
+      "Product Routine": "Day Gel",
+      "Concern": "Hyperpigmetasi\n\nUneven skin tone",
+      "Skin Type": "Normal to Oily",
+      "Finish": null,
+      "Hero Ingredient": "Edelweis Extract, Alpha Arbutin, Niacinamide, SPF 35 PA+++",
+      "Selling Point": "1. Mencerahkan \n 2. Memudarkan darkspot\n 3. Memudarkan bekas jerawat\n 4. Meratakan warna kulit\n 5. Tekstur gel ringan\n 6. SPF 35+++ melindungi kulit dari radikal bebas sinar UVA/UVB",
+      "How to Use": "Dipakai di pagi/siang hari",
+      "Image": null,
+      "image": "assets/products/P008.jpg"
+    },
+    {
+      "Product ID": "P009",
+      "Brand": "Wardah",
+      "Product Name": "CRYSTAL SECRET NIGHT MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Night Moisturizer",
+      "Concern": "Hyperpigmetasi\n\nUneven skin tone",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Edelweis Extract, Alpha Arbutin, Niacinamide, Brightening Peptide",
+      "Selling Point": "1. Mencerahkan \n 2. Memudarkan darkspot\n 3. Memudarkan bekas jerawat\n 4. Meratakan warna kulit\n 5. Membantu proses regenrasi sel kulit saat tidur\n 6. Menghambat produksi melanin secara medalam",
+      "How to Use": "Dipakai di malam hari",
+      "Image": null,
+      "image": "assets/products/P009.png"
+    },
+    {
+      "Product ID": "P010",
+      "Brand": "Wardah",
+      "Product Name": "DARK SPOT CORRECTOR GEL MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Dark Spot",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Tranexamic acid + 5% Niacinamide, Alpha Arbutin, SPF 35 PA+++",
+      "Selling Point": "1. Menghilangkan noda hitam di wajah\n 2. Memudarkan darkspot\n 3. Memudarkan bekas jerawat\n 4. Mencerahkan\n 5. Meratakan warna kulit\n 6. Melembabkan kulit",
+      "How to Use": "Bisa digunakan pada pagi dan malam hari",
+      "Image": null,
+      "image": "assets/products/P010.jpg"
+    },
+    {
+      "Product ID": "P011",
+      "Brand": "Wardah",
+      "Product Name": "ACNEDERM ACNE CARE MICELLAR WATER",
+      "Product Category": "Skincare",
+      "Product Routine": "First Cleanser",
+      "Concern": "Acne",
+      "Skin Type": "Oily",
+      "Finish": null,
+      "Hero Ingredient": "Salicylic Acid, Ceramide",
+      "Selling Point": "1. Mengontrol minyak berlebih\n 2. Mencegah pertumbuhan bakteri penyebab jerawat\n 3. Memperbaiki skin barrier",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P011.jpg"
+    },
+    {
+      "Product ID": "P012",
+      "Brand": "Wardah",
+      "Product Name": "ACNEDERM PURE FOAMING CLEANSER",
+      "Product Category": "Skincare",
+      "Product Routine": "Facial Wash",
+      "Concern": "Acne",
+      "Skin Type": "Normal to Oily",
+      "Finish": null,
+      "Hero Ingredient": "Salicylic Acid, Azeclair, Tea Tree Oil, Allantoin",
+      "Selling Point": "1. Mengontrol minyak berlebih\n 2. Mencegah pertumbuhan bakteri penyebab jerawat\n 3. Menenangkan dan melembabkan\n 4. Mengobati jerawat yang ada",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P012.jpg"
+    },
+    {
+      "Product ID": "P013",
+      "Brand": "Wardah",
+      "Product Name": "ACNEDERM PORE BLACKHEAD BALM",
+      "Product Category": "Skincare",
+      "Product Routine": "Blackhead Balm",
+      "Concern": "Acne",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Salicylic Acid,Tea Tree Oil, Vitamin E",
+      "Selling Point": "1. Membersihkan komedo dengan sangat baik\n 2. Mengobati jerawat yang ada\n 3. Menghambat munculnya jerawat",
+      "How to Use": "Digunakan pada area area tertentu yang terdapat komedo",
+      "Image": null,
+      "image": "assets/products/P013.jpg"
+    },
+    {
+      "Product ID": "P014",
+      "Brand": "Wardah",
+      "Product Name": "ACNEDERM ACNE SPOT TREATMENT GEL",
+      "Product Category": "Skincare",
+      "Product Routine": "Acne Spot/Obat Totol",
+      "Concern": "Acne",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Salicylic Acid, BHA",
+      "Selling Point": "1. Mengempeskan dan mengeringkan jerawat\n 2. Menenangkan kulit wajah\n 3. Memudarkan bekas jerawat",
+      "How to Use": "Gunakan 2x sehari pada pagi dan malam hari setelah penggunaankrim pagi atau malam. Gunakan pada area yang ber jerawat",
+      "Image": null,
+      "image": "assets/products/P014.jpg"
+    },
+    {
+      "Product ID": "P015",
+      "Brand": null,
+      "Product Name": "ACNEDERM PURE REFINING TONER",
+      "Product Category": "Skincare",
+      "Product Routine": "Toner",
+      "Concern": "Acne",
+      "Skin Type": "Normal to Oily",
+      "Finish": null,
+      "Hero Ingredient": "Witch Hazel Extract, Aloe Vera Extract, Zinc Gluconate",
+      "Selling Point": "1. Meringkas pori-pori\n 2. Lebih mudah menyerap manfaat krim pelembab yang akan digunakan\n 3. Mengontrol minyak berlebih\n 4. Melembabkan dan menenangkan",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P015.jpg"
+    },
+    {
+      "Product ID": "P016",
+      "Brand": "Wardah",
+      "Product Name": "ACNEDERM ACNE RELIF SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Serum",
+      "Concern": "Acne",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Azeclair, Salicylic Acid, Epi-On",
+      "Selling Point": "1. Menenangkan kulit wajah\n 2. Menghambat bakteri penyebab jerawat\n 3. Memudarkan bekas jerawat",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P016.png"
+    },
+    {
+      "Product ID": "P017",
+      "Brand": "Wardah",
+      "Product Name": "ACNEDERM DAY MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Acne",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Derma Treat Actives, SPF 15, Wilowherb Extract",
+      "Selling Point": "1. Menenangkan kulit wajah\n 2. Menghambat bakteri penyebab jerawat\n 3. Melindungi kulit dari sinar matahari\n 4. Mengontrol minyak\n 5. Terasa ringan dan cepat menyerap",
+      "How to Use": "Pelembab khusus untuk perwatan kulit berjerawat. Gunakan sunscreen untuk mendapatkan tingkat proteksi yang lebih tinggi",
+      "Image": null,
+      "image": "assets/products/P017.png"
+    },
+    {
+      "Product ID": "P018",
+      "Brand": "Wardah",
+      "Product Name": "ACNEDERM NIGHT MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Acne",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Derm Treat Actives, SPF 15, Wilowherb Extract",
+      "Selling Point": "1. Menenangkan kulit wajah\n 2. Menghambat bakteri penyebab jerawat\n 3. Melindungi kulit dari sinar matahari\n 4. Terasa ringan dan cepat menyerap",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P018.jpg"
+    },
+    {
+      "Product ID": "P019",
+      "Brand": "Wardah",
+      "Product Name": "CALM AND SOOTHE GEL MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Acne",
+      "Skin Type": "Oily",
+      "Finish": null,
+      "Hero Ingredient": "2% Centella Asiatica, Panthenol, Allantoin",
+      "Selling Point": "1. Meredakan kemerahan dan gejala kulit sensitif\n 2. Menjaga kesehatan skin barrier\n 3. Mampu mengatasi jerawat dan komedo\n 4. Cocok untuk kulit yang lagi breakout dan acne",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P019.jpg"
+    },
+    {
+      "Product ID": "P020",
+      "Brand": "Wardah",
+      "Product Name": "RENEW YOU FACIAL WASH",
+      "Product Category": "Skincare",
+      "Product Routine": "Facial Wash",
+      "Concern": "Aging",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Mild AHA, Ceramide, Bakhuciol",
+      "Selling Point": "1. Mengangkat sel kulit mati\n 2. Mengurangi kerutan dan garis halus\n 3. Menjaga kelembaban kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P020.jpg"
+    },
+    {
+      "Product ID": "P021",
+      "Brand": "Wardah",
+      "Product Name": "RENEW YOU TONER ESSENCE",
+      "Product Category": "Skincare",
+      "Product Routine": "Toner",
+      "Concern": "Aging",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "2% Peptide, 1% Beta Glucan, Vegan Squalane, Bakuchiol",
+      "Selling Point": "1. Tekstur nyaman dan cepat menyerap\n 2. Mengencangkan dan mengurangi kerutan dan garis halus\n 3. Menghaluskan tekstur kulit\n 4. Merawat elastisitas kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P021.jpg"
+    },
+    {
+      "Product ID": "P022",
+      "Brand": "Wardah",
+      "Product Name": "RENEW YOU INTENSIVE SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Serum",
+      "Concern": "Aging",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Microcapsule Retinol, Peptide Matrxyl, Nicinamide, Bakhuciol",
+      "Selling Point": "1. Meregenarasi sel kulit baru\n 2. Mengencangkan elastisitas kulit\n 3. Mengurangi kerutan dan garis halus\n 4. Mencerahkan",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P022.png"
+    },
+    {
+      "Product ID": "P023",
+      "Brand": "Wardah",
+      "Product Name": "RENEW YOU DAY MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Aging",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Peptide Matrxyl, Nicinamide, Bakhuciol, SPF 35 PA+++",
+      "Selling Point": "1. Mencerahkan\n 2. Mengencangkan elastisitas kulit\n 3. Mengurangi garis halus\n 4. Melindungi kulit dari radikal bebas",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P023.png"
+    },
+    {
+      "Product ID": "P024",
+      "Brand": "Wardah",
+      "Product Name": "RENEW YOU NIGHT MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Aging",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Microcapsule Retinol, Peptide Matrxyl, Nicinamide, Bakhuciol",
+      "Selling Point": "1. Mencerahkan\n 2. Mengencangkan elastisitas kulit\n 3. Mengurangi garis halus",
+      "How to Use": "1. Pastikan area sekitar mata dalam keadan bersih\n 2. Ambil produk secukupnya pada telapak tangan yang bersih\n 3. Oleskan secara merata pada area di sekitar mata",
+      "Image": null,
+      "image": "assets/products/P024.png"
+    },
+    {
+      "Product ID": "P025",
+      "Brand": "Wardah",
+      "Product Name": "RENEW YOU EYE CREAM",
+      "Product Category": "Skincare",
+      "Product Routine": "Eye Cream",
+      "Concern": "Aging",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Peptide Matrxyl, Nicinamide, Bisabolos, Bakhuciol",
+      "Selling Point": "1. Instant effect mengempeskan kantung mata\n 2. Menyamarkan kerutan di bawah mata\n 3. Mencerahkan kantung mata\n 4. Mengencangkan elastisitas kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P025.png"
+    },
+    {
+      "Product ID": "P026",
+      "Brand": "Wardah",
+      "Product Name": "HYDRA ROSE GEL TO FOAM CLEANSER",
+      "Product Category": "Skincare",
+      "Product Routine": "Facial Wash",
+      "Concern": "Dehydrated, Damage Skin Barrier, Dry",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Pentavitin, Rose Oil",
+      "Selling Point": "1. Tekstur gel lembut\n 2. Menghidrasi hingga 72 jam\n 3. Membersihkan tanpa rasa ketarik\n 4. Melembabkan walaupun setelah dibilas",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P026.jpg"
+    },
+    {
+      "Product ID": "P027",
+      "Brand": "Wardah",
+      "Product Name": "HYDRAROSE BOUNCY AND GLOW MILKY TONER\n",
+      "Product Category": "Skincare",
+      "Product Routine": "Toner",
+      "Concern": "Dehydrated, Damage Skin Barrier, Dry",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Pentavitin, Rose Water, Allantoin",
+      "Selling Point": "1. Menghidrasi hingga 72 jam\n 2. Mengembalikan PH dan kelembaban kulit\n 3. Skin Preparation yang baik mampu untuk menenangkan kulit wajah\n 4. Menenangkan kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P027.jpg"
+    },
+    {
+      "Product ID": "P028",
+      "Brand": "Wardah",
+      "Product Name": "HYDRA ROSE DEEP BARRIER REPAIR SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Serum",
+      "Concern": "Dehydrated, Damage Skin Barrier, Dry",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Pentavitin, Rose Oil",
+      "Selling Point": "1. Menghdirasi hingga 72 jam\n 2. Melembabkan\n 3. Memperbaiki skin barrier\n 4. Ringan da cepat meresap",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P028.jpg"
+    },
+    {
+      "Product ID": "P029",
+      "Brand": "Wardah",
+      "Product Name": "HYDRA ROSE DEWY AQUA DAY GEL",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Dehydrated, Damage Skin Barrier, Dry",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Pentavitin, Rose Oil, Antioxidant, Bio hyaluronic Acid",
+      "Selling Point": "1. Menghdirasi hingga 72 jam\n 2. Melembabkan\n 3. Memeberikan perlindungan bagi kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P029.jpg"
+    },
+    {
+      "Product ID": "P030",
+      "Brand": "Wardah",
+      "Product Name": "HYDRA ROSE RICH NIGHT GEL",
+      "Product Category": "Moisturizer",
+      "Product Routine": "Moisturizer",
+      "Concern": "Dehydrated, Damage Skin Barrier, Dry",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Pentavitin, Rose Oil, Vitamin E, Bisabolol",
+      "Selling Point": "1. Menghdirasi hingga 72 jam\n 2. Melembabkan\n 3. Meredakan kemerahan",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P030.jpg"
+    },
+    {
+      "Product ID": "P031",
+      "Brand": "Wardah",
+      "Product Name": "DEEP WATER RESTORE GEL MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Dehydrated, Damage Skin Barrier, Dry",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "14x Hyaluronic Acid, 1% Pentaviti, 1.5% Hydra β-Glucann",
+      "Selling Point": "1. Menghidrasi\n 2. Memperbaiki skin barrier\n 3. Menenangkan kulit wajah",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P031.jpg"
+    },
+    {
+      "Product ID": "P032",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING CLEANSING MILK",
+      "Product Category": "Skincare",
+      "Product Routine": "First Cleanser",
+      "Concern": "Dull skin",
+      "Skin Type": "Norml to Dry",
+      "Finish": null,
+      "Hero Ingredient": "Advance Niacinamide",
+      "Selling Point": "1. 2-in-1 First Cleanser (membersihkan dan melembabkan)\n 2. Tekstur ringan dan nyaman\n 3. Mencerahkan",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P032.jpg"
+    },
+    {
+      "Product ID": "P033",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING OIL-INFUSED MICELLAR WATER",
+      "Product Category": "Skincare",
+      "Product Routine": "First Cleanser",
+      "Concern": "Dull skin",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Micellar Technology, Advanced Niacinamide, 4 Pure Botanical Oils",
+      "Selling Point": "1. 99% Bersihkan makeup waterproof\n 2. Serum Infused Micellar Water\n 3. Bersih, cerah dan lembab tanpa rasa berminyak\n 4. Menenangkan dan menghaluskan kulit di wajah",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P033.jpg"
+    },
+    {
+      "Product ID": "P034",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING MICELLAR GENTLE FACIAL WASH",
+      "Product Category": "Skincare",
+      "Product Routine": "Facial Wash",
+      "Concern": "Dull skin, Acne Scars",
+      "Skin Type": "Normal to Dry",
+      "Finish": null,
+      "Hero Ingredient": "Micellar Technology, Advanced Niacinamide, Pure Non Soap Formula",
+      "Selling Point": "1. Mencerahkan kulit wajah dan blue light protection\n 2. Angkat kotoran tanpa rasa ketarik\n 3. Angkat kotoran dan minyak berlebih",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P034.jpg"
+    },
+    {
+      "Product ID": "P035",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING WHIP FACIAL FOAM",
+      "Product Category": "Skincare",
+      "Product Routine": "Facial Wash",
+      "Concern": "Dull skin, Acne Scars",
+      "Skin Type": "Normal to Oily",
+      "Finish": null,
+      "Hero Ingredient": "Advanced Niacinamide, Creamy Whip Technology",
+      "Selling Point": "1. Creamy whip technology, busa melimpah dan lembut\n 2. Deep cleansing, 5x busa lebih halus bersihkan hingga ke pori\n 3. Mencerahkan kulit wajah dan blue light protection",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P035.jpg"
+    },
+    {
+      "Product ID": "P036",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING GENTLE EXFOLIATOR",
+      "Product Category": "Skincare",
+      "Product Routine": "Exfoliator",
+      "Concern": "Dull skin, Acne Scars",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Advanced Niacinamie, Sustanaible Exfoliant",
+      "Selling Point": "1. Bersihkan pori-pori dengan angkat sebum dan sel kulit mati\n 2. Mencerahkan kulit wajah",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P036.png"
+    },
+    {
+      "Product ID": "P037",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING BLUE CLAY MASK",
+      "Product Category": "Skincare",
+      "Product Routine": "Mask",
+      "Concern": "Dull skin, Acne Scars",
+      "Skin Type": "Normal to Oily",
+      "Finish": null,
+      "Hero Ingredient": "Advanced Niacinamide, Mineral Clay",
+      "Selling Point": "1. Menyerap minyak berlebih\n 2. Efek dingin yang menyejukkan\n 3. Mencerahkan kulit wajah dan blue light protection",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P037.jpg"
+    },
+    {
+      "Product ID": "P038",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING FACE TONER",
+      "Product Category": "Skincare",
+      "Product Routine": "Toner",
+      "Concern": "Dull skin, Acne Scars",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Advanced Niacinamide, pH Balance Formula",
+      "Selling Point": "1. Mencerahkan kulit wajah dan blue light protection\n 2. Menjaga pH alami kulit di level 5.0",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P038.jpg"
+    },
+    {
+      "Product ID": "P039",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING SERUM AMPOULE",
+      "Product Category": "Skincare",
+      "Product Routine": "Serum",
+      "Concern": "Dull skin, Acne Scars",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Advanced Niacinamide, Bisabolol",
+      "Selling Point": "1. Mencerahkan kulit wajah da blue light protection\n 2. Mengurangi kemerahan\n 3. Menyamarkan bekas jearwat\n 3. Menjaga kelembaban kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P039.jpg"
+    },
+    {
+      "Product ID": "P040",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING DAY CREAM SPF 30 PA+++",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Dull skin, Acne Scars",
+      "Skin Type": "Normal to Dry",
+      "Finish": null,
+      "Hero Ingredient": "Advanced Niacinamide, SPF 30 PA+++",
+      "Selling Point": "1. Mencerahkan kulit wajah da blue light protection\n 2. Menyamarkan bekas jearwat\n 3. Menjaga kelembaban kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P040.png"
+    },
+    {
+      "Product ID": "P041",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING DAY GEL",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Dull skin, Acne Scars",
+      "Skin Type": "Normal to Oily",
+      "Finish": null,
+      "Hero Ingredient": "Advanced Niacinamide, UV Filter",
+      "Selling Point": "1. Mencerahkan kulit wajah dan blue light protection\n 2. Menyamarkan bekas jearwat\n 3. Menjaga kelembaban kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P041.jpg"
+    },
+    {
+      "Product ID": "P042",
+      "Brand": "Wardah",
+      "Product Name": "LIGHTENING NIGHT CREAM",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Dull skin, Acne Scars",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Advanced Niacinamide, Licorice Extract",
+      "Selling Point": "1. Mencerahkan kulit wajah dan blue light protection\n 2. Menyamarkan bekas jearwat\n 3. Menjaga kelembaban kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P042.jpg"
+    },
+    {
+      "Product ID": "P043",
+      "Brand": "Wardah",
+      "Product Name": "C-DEFENSE ENERGIZING CREAMY WASH",
+      "Product Category": "Skincare",
+      "Product Routine": "Facial Wash",
+      "Concern": "Dull skin",
+      "Skin Type": "Normal to Dry",
+      "Finish": null,
+      "Hero Ingredient": "Hi-Grade Vitamin C, Active Moist Complex, Panthenol",
+      "Selling Point": "1. Membersihkan kotoran, makeup & minyak\n 2. Mencerahkan kulit wajah\n 3. Antioxidant yang melindungi kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P043.png"
+    },
+    {
+      "Product ID": "P044",
+      "Brand": "Wardah",
+      "Product Name": "C-DEFENSE ENERGIZING WHIP FOAM",
+      "Product Category": "Skincare",
+      "Product Routine": "Facial Wash",
+      "Concern": "Dull skin",
+      "Skin Type": "Normal to Oily",
+      "Finish": null,
+      "Hero Ingredient": "Hi-Grade Vitamin C, Dense Whip Particles",
+      "Selling Point": "1. Menghasilkan busa yang pada sangat baik angkat kotorn di wajah\n 2. Antioxidant yang melindungi kulit\n 3. Mencerahkan kulit wajah",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P044.png"
+    },
+    {
+      "Product ID": "P045",
+      "Brand": "Wardah",
+      "Product Name": "C-DEFENSE WATERCLAY MASK",
+      "Product Category": "Skincare",
+      "Product Routine": "Mask",
+      "Concern": "Dull skin",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Hi-Grade Vitamin C, Microclay Particles, Triple Moisturizing Agent",
+      "Selling Point": "1. Antioxidant yang melindungi kulit\n 2. Mencerahkan kulit wajah\n 3. engangkat sel kulit mati\n 4. Menjaga kelembaban",
+      "How to Use": "1. Aplikasikan masker pada kulit wajah yang bersih kecuali area sensitif di sekitar mata dan mulut\n 2. Diamkan 10 - 15 menit sampai produk mengering\n 3. Bilas produk hingga bersih",
+      "Image": null,
+      "image": "assets/products/P045.png"
+    },
+    {
+      "Product ID": "P046",
+      "Brand": "Wardah",
+      "Product Name": "C-DEFENSE FACE MIST",
+      "Product Category": "Skincare",
+      "Product Routine": "Face Mist",
+      "Concern": "Dull skin",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Hi-Grade Vitamin C, Triple Moisturizing Factor",
+      "Selling Point": "1. Menyegarkan, melembabkan, serta melindungi kulit dari radikal bebas.\n 2. Dapat digunakan untuk menjaga makeup agar tetap stay",
+      "How to Use": "Dapat digunakan kapanpun dan dimanapun untuk kesegaran dan kelembaban optimal",
+      "Image": null,
+      "image": "assets/products/P046.jpg"
+    },
+    {
+      "Product ID": "P047",
+      "Brand": "Wardah",
+      "Product Name": "C-DEFENSE SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Serum",
+      "Concern": "Dull skin",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Hi-Grade Vitamin C, Biosaccharide, Aloe Vera",
+      "Selling Point": "1. Antioxidant yang melindungi kulit\n 2. Melembabkan dan menenangkan kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P047.png"
+    },
+    {
+      "Product ID": "P048",
+      "Brand": "Wardah",
+      "Product Name": "C-DEFENSE MOUSSE MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Dull skin",
+      "Skin Type": "All skin type",
+      "Finish": "Matte",
+      "Hero Ingredient": "Hi-Grade Vitamin C, Moistprime Technology, SPF 15 PA ++",
+      "Selling Point": "1. Tekstur velvet yang nyaman\n 2. Berfungsi sebagai pelembab sekaligus primer\n 3. Antioxidant yang melindungi kulit\n 4. SPF 15 PA++",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P048.png"
+    },
+    {
+      "Product ID": "P049",
+      "Brand": "Wardah",
+      "Product Name": "C-DEFENSE SLEEPING MASK",
+      "Product Category": "Skincare",
+      "Product Routine": "Mask",
+      "Concern": "Dull skin",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Hi-Grade Vitamin C, Moistlock Complex",
+      "Selling Point": "1. Merawat kulit lelah dari akumulasi radikal bebas\n 2. Mencerahkan kkulit wajah\n 3. Menghidrasi dan Melembabkan",
+      "How to Use": "1. Pastikan wajah dalam keadaan bersih\n 2. Oleskan produk pada seluruh wajah dan leher secara merata\n 3. Diamkan semalaman agar terserap sempurna\n 4. Bilas hingga bersih keesokan harinya",
+      "Image": null,
+      "image": "assets/products/P049.jpg"
+    },
+    {
+      "Product ID": "P050",
+      "Brand": "Wardah",
+      "Product Name": "RADIANT CHARGE GEL MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Dull skin",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "5x Vitamin C + Adenosine, Allantoin, 1% Silvervine, 1% Adenosine",
+      "Selling Point": "1. Healthy energized skin, bebas lesu dan kusam\n 2. Mencerahkan kulit wajah\n 3. Menenangkan kulit wajah\n 4. Melembabkan\n 5. Meratakan tektur kulit\n 6. Meningkatkan elastisitas",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P050.png"
+    },
+    {
+      "Product ID": "P051",
+      "Brand": "Wardah",
+      "Product Name": "NATURE DAILY ALOE SEAWEED MICELLAR WATER",
+      "Product Category": "Skincare",
+      "Product Routine": "First Cleanser",
+      "Concern": "Sensitive, Damage skin barrier",
+      "Skin Type": "Normal to Dry",
+      "Finish": null,
+      "Hero Ingredient": "Allantoin, Panthenol, Aloe dan Sewaweed Extract",
+      "Selling Point": "1. Meningkatkan skin barrier\n 2. Menghdirasi kulit\n 3. Meredakan Kemerahan",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P051.png"
+    },
+    {
+      "Product ID": "P052",
+      "Brand": "Wardah",
+      "Product Name": "NATURE DAIL ALOE HYDRAMILD FACIAL WASH",
+      "Product Category": "Skincare",
+      "Product Routine": "Facial Wash",
+      "Concern": "Sensitive, Damage skin barrier",
+      "Skin Type": "Normal to Dry",
+      "Finish": null,
+      "Hero Ingredient": "Aloe Vera Extract, Triple Hydrating, Advanced Dermaclear",
+      "Selling Point": "1. Mengangkat kotoran dan sebum higga ke pori-pori\n 2. Menenangkan kulit\n 3. Melembabkan kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P052.jpg"
+    },
+    {
+      "Product ID": "P053",
+      "Brand": "Wardah",
+      "Product Name": "NATURE DAILY ALOE HYDRAMILD TONER ESSENCE",
+      "Product Category": "Skincare",
+      "Product Routine": "Toner",
+      "Concern": "Sensitive, Damage skin barrier",
+      "Skin Type": "Normal to Dry",
+      "Finish": null,
+      "Hero Ingredient": "100% Aloe Vera Extract, Allantoin",
+      "Selling Point": "1. 5in1 Natural Essence Toner (Toner, Essence, Face Mask, Eye Mask, dan Face Mist)\n 2. Melembabkan dan menyegarkan kulit\n 3. Menenangkan kulit wajah",
+      "How to Use": "1. Toner : menggunakan kapas dengan diusap sekaligus angkat kotoran\n 2. Essence : menggunakan telapak tangan untuk aplikas\n 3. Mask : menggunakan kapas yang di kompres dibagian yang membutuhkan kelembapan atau kesegaran seperti mata,bagian pipi, dahi.\n 4. Mist : memasukan ke dalam spray bottle, kemudian digunakan saat kulit wajah butuh kesegeran dan kelembapan saat malam hari",
+      "Image": null,
+      "image": "assets/products/P053.jpg"
+    },
+    {
+      "Product ID": "P054",
+      "Brand": "Wardah",
+      "Product Name": "NATURE DAILY ALOE HYDRAMILD MULTIFUNCTION GEL",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Sensitive, Damage skin barrier",
+      "Skin Type": "Normal to Dry",
+      "Finish": null,
+      "Hero Ingredient": "Hydramild Aloe Vera Extract, Allantoin",
+      "Selling Point": "1. Memperkuat skin barrier\n 2. Daat digunakan untuk face, body dan hair\n 3. Menenagkan dan melembabkan kulit",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P054.jpg"
+    },
+    {
+      "Product ID": "P055",
+      "Brand": "Wardah",
+      "Product Name": "BRIGHT C + HYDRATING SUNSCREEN SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Sunscreen",
+      "Concern": "Dull skin",
+      "Skin Type": "All skin type",
+      "Finish": "Natural",
+      "Hero Ingredient": "Vitamin C, Niacinamide, Luminescene, SPF 35 PA+++",
+      "Selling Point": "1. Antioksidan melindungi kulit wajah\n 2. Mencerahkan kulit wajah\n 3. Menghidrasi kulit wajah\n 4. 0% Alcohol",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P055.jpg"
+    },
+    {
+      "Product ID": "P056",
+      "Brand": "Wardah",
+      "Product Name": "ACTIVE PROTECTION SUNSCREEN SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Sunscreen",
+      "Concern": "Sporty",
+      "Skin Type": "All skin type",
+      "Finish": "Satin",
+      "Hero Ingredient": "Bisabolol, Raykami, SPF 50 PA++++",
+      "Selling Point": "1. Cocok buat kegiatan outdor\n 2. Cocok buat yang suka olahraga\n 3. Water Resistant\n 4. Melindungi kuli dari sinar UVA/UVB, dan Bluelight\n 5. Melindungi kulit dari sinar matahari\n 6. 0% Alcohol",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P056.png"
+    },
+    {
+      "Product ID": "P057",
+      "Brand": "Wardah",
+      "Product Name": "COLLAGEN PEPTIDE SUSNCREEN SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Sunscreen",
+      "Concern": "Skin Barrier, Collagen Boosting",
+      "Skin Type": "All skin type",
+      "Finish": "Glow",
+      "Hero Ingredient": "Collagen Peptide, Ceramide, Allantoin, SPF 50 PA++++",
+      "Selling Point": "1. Meningkatkan skin barrier\n 2. Menghdirasi kulit\n 3. Menenangkan kemerahan\n 4. 0% Alcohol and zero whitecast\n 5. Melindungi kuli dari sinar UVA/UVB, dan Bluelight\n 6. Melindungi kulit dari sinar matahari",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P057.jpg"
+    },
+    {
+      "Product ID": "P058",
+      "Brand": "Wardah",
+      "Product Name": "AIRY SMOOTH SUNSCREEN SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Sunscreen",
+      "Concern": "Oil Control",
+      "Skin Type": "Oily",
+      "Finish": "Matte",
+      "Hero Ingredient": "Centella, Bera Mineral, Raykami, SPF 50 PA++++",
+      "Selling Point": "1. Menenangkan kulit\n 2. Mengurangi kemerahan\n 3. Menjaga skin barrier\n 4. Mengontrol produksi sebum\n 5. Antioxidant melindungi kulit\n 6. 0% Alcohol",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P058.png"
+    },
+    {
+      "Product ID": "P059",
+      "Brand": "Wardah",
+      "Product Name": "LIGHT MATTE SUNSTICK",
+      "Product Category": "Skincare",
+      "Product Routine": "Sunscreen",
+      "Concern": "Base Makeup",
+      "Skin Type": "All skin type",
+      "Finish": "Satin",
+      "Hero Ingredient": "Vitamin E, Aqua Power Technology, Broad Spectrum Protection, SPF 50 PA++++",
+      "Selling Point": "1. 3in1 sebagai serum, primer, sunsctick\n 2. Antioxidant kuat yang melindungi kulit\n 3. Menjaga kelembaban kulit\n 4. Melindungi kuli dari sinar UVA/UVB, dan Bluelight\n 5. Melindungi kulit dari sinar matahari\n 6. 0% Alcohol",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P059.jpg"
+    },
+    {
+      "Product ID": "P060",
+      "Brand": null,
+      "Product Name": "ACNE CALMING SPF 50 SUNSCREEN SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Sunscreen",
+      "Concern": "Acne, Breakout",
+      "Skin Type": "Oily",
+      "Finish": "Natural",
+      "Hero Ingredient": "Panthenol, Salicylic Acid, VIT B3",
+      "Selling Point": "1. Melawan bakteri penyebab jerawat\n 2. Menenangkan jerawat dan kemerahan\n 3. Mencerahkan dan memudarkan noda hitam\n 4. Menyerap minyak berlebih",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P060.jpg"
+    },
+    {
+      "Product ID": "P061",
+      "Brand": "Wardah",
+      "Product Name": "ACNE CALMING SPF 35 SUNSCREEN SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Sunscreen",
+      "Concern": "Acne, Breakout",
+      "Skin Type": "Oily",
+      "Finish": "Natural",
+      "Hero Ingredient": "Panthenol, Salicylic Acid, VIT B4",
+      "Selling Point": "1. Melawan bakteri penyebab jerawat\n 2. Menenangkan jerawat dan kemerahan\n 3. Mencerahkan dan memudarkan noda hitam\n 4. Menyerap minyak berlebih",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P061.jpg"
+    },
+    {
+      "Product ID": "P062",
+      "Brand": "Wardah",
+      "Product Name": "TONE UP SUNSCREEN",
+      "Product Category": "Skincare",
+      "Product Routine": "Sunscreen",
+      "Concern": "Dark Spot, Hyperpigmentation",
+      "Skin Type": "All skin type",
+      "Finish": "Semi Glow",
+      "Hero Ingredient": "Tranexamic acid, Bright Peptide",
+      "Selling Point": "1. Mencerahkan kulit wajah\n 2. Meratakan warna kulit wajah\n 3. Cocok buat base makeup",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P062.png"
+    },
+    {
+      "Product ID": "P063",
+      "Brand": "Wardah",
+      "Product Name": "PHYSICAL SUNSCREEN SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": "Sunscreen",
+      "Concern": "Sensitive",
+      "Skin Type": "All skin type",
+      "Finish": "Natural",
+      "Hero Ingredient": "Heartleaf, Uji Matcha Kyoto, Oat",
+      "Selling Point": "1. Ringan cepat meresap\n 2. No white case\n 3. Cocok buat kulit sensitive",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P063.jpg"
+    },
+    {
+      "Product ID": "P064",
+      "Brand": "Wardah",
+      "Product Name": "WARDAH DERMA SENSITIVE SKIN RESCUE MOISTURIZER",
+      "Product Category": "Skincare",
+      "Product Routine": "Moisturizer",
+      "Concern": "Sensitive, Damage skin barrier",
+      "Skin Type": "All skin type",
+      "Finish": null,
+      "Hero Ingredient": "Neutrazen, Madecassoside, Biomimetic Ceramide",
+      "Selling Point": "1. Membuat kulit jadi lebih tidak reaktif\n 2. Meredakan kemerahan\n 3. Menenagkan kuli\n 4. Memperbaiki skin barrier",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P064.jpg"
+    },
+    {
+      "Product ID": "P065",
+      "Brand": "Wardah",
+      "Product Name": "SPRAY ON SERUM",
+      "Product Category": "Skincare",
+      "Product Routine": null,
+      "Concern": "Dry, Dehydrated",
+      "Skin Type": "Normal to Dry",
+      "Finish": "Glowing",
+      "Hero Ingredient": "Biomimetic Peptide",
+      "Selling Point": "1. Menghidrasi\n 2. Meningkatkan kulit glowing\n 3. Mencerahkan\n 4. Menyempurnakan tampilan makeup",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P065.jpg"
+    },
+    {
+      "Product ID": "P066",
+      "Brand": "Wardah",
+      "Product Name": "LONGWEAR SKIN SETTER SETTING SPRAY",
+      "Product Category": "MAKEUP",
+      "Product Routine": null,
+      "Concern": "Patchy, crack, oxidize",
+      "Skin Type": "All skin type",
+      "Finish": "Skin like finish",
+      "Hero Ingredient": "Centella Asiatica (Cica) dan Hyaluronic Acid",
+      "Selling Point": "1. Mengunci makeup up to 24H",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P066.png"
+    },
+    {
+      "Product ID": "P067",
+      "Brand": "Wardah",
+      "Product Name": "VELVET POWDER FOUNDATION COLORFIT",
+      "Product Category": "MAKEUP",
+      "Product Routine": null,
+      "Concern": "Normal to Oily",
+      "Skin Type": "All skin type",
+      "Finish": "Matte",
+      "Hero Ingredient": "Pore & Oil Balancing Powder, Centella Asiatica Extract",
+      "Selling Point": "1. Menyamarkan pori\n 2. Menahan minyak\n 3. Tahan lama hingga 12 jam.",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P067.png"
+    },
+    {
+      "Product ID": "P068",
+      "Brand": "Wardah",
+      "Product Name": "HD BLURIFY LOOSE POWDER COLORFIT",
+      "Product Category": "MAKEUP",
+      "Product Routine": null,
+      "Concern": "Normal to Oily",
+      "Skin Type": "All skin type",
+      "Finish": "Matte",
+      "Hero Ingredient": "Centella Asiatica (CICA), Zinc Oxide dan Titanium Dioxide",
+      "Selling Point": "1. Effect Blur\n 2. Oil control\n 3. Tahan lama hingga 16H\n 4. Acne prone skin",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P068.jpg"
+    },
+    {
+      "Product ID": "P069",
+      "Brand": "Wardah",
+      "Product Name": "COLORFIT GLOW CUSHION",
+      "Product Category": "MAKEUP",
+      "Product Routine": null,
+      "Concern": "Normal to Dry",
+      "Skin Type": "Normal to Dry",
+      "Finish": "Glow",
+      "Hero Ingredient": "Centella Asiatica (CICA) dan Hydra ß-Glucan",
+      "Selling Point": "1. Finish glow\n 2. Tahan lama hingga 12H\n 3. Minim oxidize\n 4. Melembapkan\n 5. Menenangkan kulit\n 6. Dilengkapi perlindungan SPF 40 PA+++",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P069.jpg"
+    },
+    {
+      "Product ID": "P070",
+      "Brand": "Wardah",
+      "Product Name": "ColoRFIT 5D BLUR CLOUD CUSHION",
+      "Product Category": "MAKEUP",
+      "Product Routine": null,
+      "Concern": "Normal to Oily",
+      "Skin Type": "Normal to Oily",
+      "Finish": "Matte",
+      "Hero Ingredient": "Nano-Hyaluron dan CICA, SPF 50 PA++++",
+      "Selling Point": "1. Menutup noda dan bekas jerawat dengan sempurna\n2. Menyamarkan pori-pori\n3. Tahan lama hingga 18H\n4. Oil Control\n5. Dilengkapi perlindungan SPF 40 PA+++",
+      "How to Use": null,
+      "Image": null,
+      "image": "assets/products/P070.jpg"
+    }
+  ],
+  "skinQuestions": [
+    {
+      "id": "Q1",
+      "text": "Setelah cuci muka dan tidak memakai skincare, bagaimana kondisi kulitmu?",
+      "options": [
+        {
+          "id": "A1",
+          "text": "Terasa Kencang/Kering"
+        },
+        {
+          "id": "B1",
+          "text": "Nyaman"
+        },
+        {
+          "id": "C1",
+          "text": "Mulai Berminyak"
+        },
+        {
+          "id": "D1",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "text": "Bagian wajah mana yang paling cepat berminyak?",
+      "options": [
+        {
+          "id": "A2",
+          "text": "Tidak Ada"
+        },
+        {
+          "id": "B2",
+          "text": "T-Zone"
+        },
+        {
+          "id": "C2",
+          "text": "Hampir Seluruh Wajah"
+        },
+        {
+          "id": "D2",
+          "text": "Area Tertentu Saja"
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "text": "Setelah menggunakan skincare, biasanya kulit terasa?",
+      "options": [
+        {
+          "id": "A3",
+          "text": "Mudah Kering/Ketarik"
+        },
+        {
+          "id": "B3",
+          "text": "Nyaman dan Lembab"
+        },
+        {
+          "id": "C3",
+          "text": "Mudah Berminyak"
+        },
+        {
+          "id": "D3",
+          "text": "Kadang Kering, Kadang Berminyak"
+        }
+      ]
+    }
+  ],
+  "concernQuestions": [
+    {
+      "id": "Q4",
+      "text": "Apa yang paling ingin kamu perbaiki dari kondisi kulitmu?",
+      "options": [
+        {
+          "id": "A4",
+          "text": "Jerawat"
+        },
+        {
+          "id": "B4",
+          "text": "Kusam"
+        },
+        {
+          "id": "C4",
+          "text": "Dark spot"
+        },
+        {
+          "id": "D4",
+          "text": "Bekas jerawat"
+        },
+        {
+          "id": "E4",
+          "text": "Dehidrasi"
+        },
+        {
+          "id": "F4",
+          "text": "Skin barrier lemah"
+        },
+        {
+          "id": "G4",
+          "text": "Sensitif"
+        },
+        {
+          "id": "H4",
+          "text": "Kemerahan"
+        },
+        {
+          "id": "I4",
+          "text": "Wrinkle/fine line"
+        },
+        {
+          "id": "J4",
+          "text": "large pore"
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "text": "Seberapa sering masalah ini muncul?",
+      "options": [
+        {
+          "id": "A5",
+          "text": "Sesekali"
+        },
+        {
+          "id": "B5",
+          "text": "Beberapa kali dalam sebulan"
+        },
+        {
+          "id": "C5",
+          "text": "Sering"
+        },
+        {
+          "id": "D5",
+          "text": "Hampir selalu"
+        }
+      ]
+    }
+  ],
+  "skinTypes": [
+    {
+      "id": "ST001",
+      "name": "Normal"
+    },
+    {
+      "id": "ST002",
+      "name": "Dry"
+    },
+    {
+      "id": "ST003",
+      "name": "Oily"
+    },
+    {
+      "id": "ST004",
+      "name": "All Skin Type"
+    }
+  ],
+  "concerns": [
+    {
+      "id": "C001",
+      "name": "Dark Spot"
+    },
+    {
+      "id": "C002",
+      "name": "Acne"
+    },
+    {
+      "id": "C003",
+      "name": "Aging"
+    },
+    {
+      "id": "C004",
+      "name": "Dehydrated, Damage Skin Barrier, Dry"
+    },
+    {
+      "id": "C005",
+      "name": "Dull Skin"
+    },
+    {
+      "id": "C006",
+      "name": "Dull Skin, Acne Scars"
+    },
+    {
+      "id": "C007",
+      "name": "Sensitive, Damage Skin Barrier"
+    },
+    {
+      "id": "C008",
+      "name": "Sporty"
+    },
+    {
+      "id": "C009",
+      "name": "Skin Barrier, Collagen Boosting"
+    },
+    {
+      "id": "C010",
+      "name": "Oil Control"
+    },
+    {
+      "id": "C011",
+      "name": "Base Makeup"
+    },
+    {
+      "id": "C012",
+      "name": "Acne, Breakout"
+    },
+    {
+      "id": "C013",
+      "name": "Dark Spot, Hyperpigmentation"
+    },
+    {
+      "id": "C014",
+      "name": "Sensitive"
+    },
+    {
+      "id": "C015",
+      "name": "Dry, Dehydrated"
+    },
+    {
+      "id": "C016",
+      "name": "Patchy, Crack, Oxidize"
+    },
+    {
+      "id": "C017",
+      "name": "Normal to Oily"
+    },
+    {
+      "id": "C018",
+      "name": "Normal to Dry"
+    }
+  ],
+  "skinMap": {
+    "A1|A2|A3": "ST002",
+    "A1|A2|B3": "ST002",
+    "A1|A2|C3": "ST002",
+    "A1|A2|D3": "ST002",
+    "A1|B2|A3": "ST002",
+    "A1|B2|B3": "ST002",
+    "A1|B2|C3": "ST002",
+    "A1|B2|D3": "ST002",
+    "A1|C2|A3": "ST002",
+    "A1|C2|B3": "ST002",
+    "A1|C2|C3": "ST002",
+    "A1|C2|D3": "ST002",
+    "A1|D2|A3": "ST002",
+    "A1|D2|B3": "ST002",
+    "A1|D2|C3": "ST002",
+    "A1|D2|D3": "ST002",
+    "B1|A2|A3": "ST002",
+    "B1|A2|B3": "ST001",
+    "B1|A2|C3": "ST003",
+    "B1|A2|D3": "ST001",
+    "B1|B2|A3": "ST002",
+    "B1|B2|B3": "ST001",
+    "B1|B2|C3": "ST003",
+    "B1|B2|D3": "ST001",
+    "B1|C2|A3": "ST002",
+    "B1|C2|B3": "ST001",
+    "B1|C2|C3": "ST003",
+    "B1|C2|D3": "ST003",
+    "B1|D2|A3": "ST002",
+    "B1|D2|B3": "ST001",
+    "B1|D2|C3": "ST003",
+    "B1|D2|D3": "ST003",
+    "C1|A2|A3": "ST003",
+    "C1|A2|B3": "ST003",
+    "C1|A2|C3": "ST003",
+    "C1|A2|D3": "ST003",
+    "C1|B2|A3": "ST003",
+    "C1|B2|B3": "ST003",
+    "C1|B2|C3": "ST003",
+    "C1|B2|D3": "ST003",
+    "C1|C2|A3": "ST003",
+    "C1|C2|B3": "ST003",
+    "C1|C2|C3": "ST003",
+    "C1|C2|D3": "ST003",
+    "C1|D2|A3": "ST003",
+    "C1|D2|B3": "ST003",
+    "C1|D2|C3": "ST003",
+    "C1|D2|D3": "ST003",
+    "D1|A2|A3": "ST002",
+    "D1|A2|B3": "ST001",
+    "D1|A2|C3": "ST003",
+    "D1|A2|D3": "ST004",
+    "D1|B2|A3": "ST002",
+    "D1|B2|B3": "ST001",
+    "D1|B2|C3": "ST003",
+    "D1|B2|D3": "ST004",
+    "D1|C2|A3": "ST002",
+    "D1|C2|B3": "ST001",
+    "D1|C2|C3": "ST003",
+    "D1|C2|D3": "ST003",
+    "D1|D2|A3": "ST002",
+    "D1|D2|B3": "ST001",
+    "D1|D2|C3": "ST003",
+    "D1|D2|D3": "ST004"
+  },
+  "concernMap": {
+    "A4|A5": "C002",
+    "A4|B5": "C002",
+    "A4|C5": "C012",
+    "A4|D5": "C012",
+    "B4|A5": "C005",
+    "B4|B5": "C005",
+    "B4|C5": "C005",
+    "B4|D5": "C005",
+    "C4|A5": "C001",
+    "C4|B5": "C001",
+    "C4|C5": "C013",
+    "C4|D5": "C013",
+    "D4|A5": "C006",
+    "D4|B5": "C006",
+    "D4|C5": "C006",
+    "D4|D5": "C006",
+    "E4|A5": "C015",
+    "E4|B5": "C015",
+    "E4|C5": "C004",
+    "E4|D5": "C004",
+    "F4|A5": "C009",
+    "F4|B5": "C009",
+    "F4|C5": "C007",
+    "F4|D5": "C007",
+    "G4|A5": "C014",
+    "G4|B5": "C014",
+    "G4|C5": "C007",
+    "G4|D5": "C007",
+    "H4|A5": "C014",
+    "H4|B5": "C014",
+    "H4|C5": "C007",
+    "H4|D5": "C007",
+    "I4|A5": "C003",
+    "I4|B5": "C003",
+    "I4|C5": "C003",
+    "I4|D5": "C003",
+    "J4|A5": "C010",
+    "J4|B5": "C010",
+    "J4|C5": "C010",
+    "J4|D5": "C010"
+  },
+  "pToS": [
+    [
+      "P001",
+      "ST001"
+    ],
+    [
+      "P001",
+      "ST002"
+    ],
+    [
+      "P002",
+      "ST001"
+    ],
+    [
+      "P002",
+      "ST003"
+    ],
+    [
+      "P003",
+      "ST004"
+    ],
+    [
+      "P004",
+      "ST004"
+    ],
+    [
+      "P005",
+      "ST004"
+    ],
+    [
+      "P006",
+      "ST004"
+    ],
+    [
+      "P007",
+      "ST001"
+    ],
+    [
+      "P007",
+      "ST002"
+    ],
+    [
+      "P008",
+      "ST001"
+    ],
+    [
+      "P008",
+      "ST003"
+    ],
+    [
+      "P009",
+      "ST004"
+    ],
+    [
+      "P010",
+      "ST004"
+    ],
+    [
+      "P011",
+      "ST003"
+    ],
+    [
+      "P012",
+      "ST001"
+    ],
+    [
+      "P012",
+      "ST003"
+    ],
+    [
+      "P013",
+      "ST004"
+    ],
+    [
+      "P014",
+      "ST004"
+    ],
+    [
+      "P015",
+      "ST001"
+    ],
+    [
+      "P015",
+      "ST003"
+    ],
+    [
+      "P016",
+      "ST004"
+    ],
+    [
+      "P017",
+      "ST004"
+    ],
+    [
+      "P018",
+      "ST004"
+    ],
+    [
+      "P019",
+      "ST003"
+    ],
+    [
+      "P020",
+      "ST004"
+    ],
+    [
+      "P021",
+      "ST004"
+    ],
+    [
+      "P022",
+      "ST004"
+    ],
+    [
+      "P023",
+      "ST004"
+    ],
+    [
+      "P024",
+      "ST004"
+    ],
+    [
+      "P025",
+      "ST004"
+    ],
+    [
+      "P026",
+      "ST004"
+    ],
+    [
+      "P027",
+      "ST004"
+    ],
+    [
+      "P028",
+      "ST004"
+    ],
+    [
+      "P029",
+      "ST004"
+    ],
+    [
+      "P030",
+      "ST004"
+    ],
+    [
+      "P031",
+      "ST004"
+    ],
+    [
+      "P032",
+      "ST001"
+    ],
+    [
+      "P032",
+      "ST002"
+    ],
+    [
+      "P033",
+      "ST004"
+    ],
+    [
+      "P034",
+      "ST001"
+    ],
+    [
+      "P034",
+      "ST002"
+    ],
+    [
+      "P035",
+      "ST001"
+    ],
+    [
+      "P035",
+      "ST003"
+    ],
+    [
+      "P036",
+      "ST004"
+    ],
+    [
+      "P037",
+      "ST001"
+    ],
+    [
+      "P037",
+      "ST003"
+    ],
+    [
+      "P038",
+      "ST004"
+    ],
+    [
+      "P039",
+      "ST004"
+    ],
+    [
+      "P040",
+      "ST001"
+    ],
+    [
+      "P040",
+      "ST002"
+    ],
+    [
+      "P041",
+      "ST001"
+    ],
+    [
+      "P041",
+      "ST003"
+    ],
+    [
+      "P042",
+      "ST004"
+    ],
+    [
+      "P043",
+      "ST001"
+    ],
+    [
+      "P043",
+      "ST002"
+    ],
+    [
+      "P044",
+      "ST001"
+    ],
+    [
+      "P044",
+      "ST003"
+    ],
+    [
+      "P045",
+      "ST004"
+    ],
+    [
+      "P046",
+      "ST004"
+    ],
+    [
+      "P047",
+      "ST004"
+    ],
+    [
+      "P048",
+      "ST004"
+    ],
+    [
+      "P049",
+      "ST004"
+    ],
+    [
+      "P050",
+      "ST004"
+    ],
+    [
+      "P051",
+      "ST001"
+    ],
+    [
+      "P051",
+      "ST002"
+    ],
+    [
+      "P052",
+      "ST001"
+    ],
+    [
+      "P052",
+      "ST002"
+    ],
+    [
+      "P053",
+      "ST001"
+    ],
+    [
+      "P053",
+      "ST002"
+    ],
+    [
+      "P054",
+      "ST001"
+    ],
+    [
+      "P054",
+      "ST002"
+    ],
+    [
+      "P055",
+      "ST004"
+    ],
+    [
+      "P056",
+      "ST004"
+    ],
+    [
+      "P057",
+      "ST004"
+    ],
+    [
+      "P058",
+      "ST003"
+    ],
+    [
+      "P059",
+      "ST004"
+    ],
+    [
+      "P060",
+      "ST003"
+    ],
+    [
+      "P061",
+      "ST003"
+    ],
+    [
+      "P062",
+      "ST004"
+    ],
+    [
+      "P063",
+      "ST004"
+    ],
+    [
+      "P064",
+      "ST004"
+    ],
+    [
+      "P065",
+      "ST001"
+    ],
+    [
+      "P065",
+      "ST002"
+    ],
+    [
+      "P066",
+      "ST004"
+    ],
+    [
+      "P067",
+      "ST004"
+    ],
+    [
+      "P068",
+      "ST004"
+    ],
+    [
+      "P069",
+      "ST001"
+    ],
+    [
+      "P069",
+      "ST002"
+    ],
+    [
+      "P070",
+      "ST001"
+    ],
+    [
+      "P070",
+      "ST003"
+    ]
+  ],
+  "pToC": [
+    [
+      "P001",
+      "C001"
+    ],
+    [
+      "P002",
+      "C001"
+    ],
+    [
+      "P003",
+      "C001"
+    ],
+    [
+      "P004",
+      "C001"
+    ],
+    [
+      "P005",
+      "C001"
+    ],
+    [
+      "P006",
+      "C001"
+    ],
+    [
+      "P007",
+      "C001"
+    ],
+    [
+      "P008",
+      "C001"
+    ],
+    [
+      "P009",
+      "C001"
+    ],
+    [
+      "P010",
+      "C001"
+    ],
+    [
+      "P011",
+      "C002"
+    ],
+    [
+      "P012",
+      "C002"
+    ],
+    [
+      "P013",
+      "C002"
+    ],
+    [
+      "P014",
+      "C002"
+    ],
+    [
+      "P015",
+      "C002"
+    ],
+    [
+      "P016",
+      "C002"
+    ],
+    [
+      "P017",
+      "C002"
+    ],
+    [
+      "P018",
+      "C002"
+    ],
+    [
+      "P019",
+      "C002"
+    ],
+    [
+      "P020",
+      "C003"
+    ],
+    [
+      "P021",
+      "C003"
+    ],
+    [
+      "P022",
+      "C003"
+    ],
+    [
+      "P023",
+      "C003"
+    ],
+    [
+      "P024",
+      "C003"
+    ],
+    [
+      "P025",
+      "C003"
+    ],
+    [
+      "P026",
+      "C004"
+    ],
+    [
+      "P027",
+      "C004"
+    ],
+    [
+      "P028",
+      "C004"
+    ],
+    [
+      "P029",
+      "C004"
+    ],
+    [
+      "P030",
+      "C004"
+    ],
+    [
+      "P031",
+      "C004"
+    ],
+    [
+      "P032",
+      "C005"
+    ],
+    [
+      "P033",
+      "C005"
+    ],
+    [
+      "P034",
+      "C006"
+    ],
+    [
+      "P035",
+      "C006"
+    ],
+    [
+      "P036",
+      "C006"
+    ],
+    [
+      "P037",
+      "C006"
+    ],
+    [
+      "P038",
+      "C006"
+    ],
+    [
+      "P039",
+      "C006"
+    ],
+    [
+      "P040",
+      "C006"
+    ],
+    [
+      "P041",
+      "C006"
+    ],
+    [
+      "P042",
+      "C006"
+    ],
+    [
+      "P043",
+      "C005"
+    ],
+    [
+      "P044",
+      "C005"
+    ],
+    [
+      "P045",
+      "C005"
+    ],
+    [
+      "P046",
+      "C005"
+    ],
+    [
+      "P047",
+      "C005"
+    ],
+    [
+      "P048",
+      "C005"
+    ],
+    [
+      "P049",
+      "C005"
+    ],
+    [
+      "P050",
+      "C005"
+    ],
+    [
+      "P051",
+      "C007"
+    ],
+    [
+      "P052",
+      "C007"
+    ],
+    [
+      "P053",
+      "C007"
+    ],
+    [
+      "P054",
+      "C007"
+    ],
+    [
+      "P055",
+      "C005"
+    ],
+    [
+      "P056",
+      "C008"
+    ],
+    [
+      "P057",
+      "C009"
+    ],
+    [
+      "P058",
+      "C010"
+    ],
+    [
+      "P059",
+      "C011"
+    ],
+    [
+      "P060",
+      "C012"
+    ],
+    [
+      "P061",
+      "C012"
+    ],
+    [
+      "P062",
+      "C013"
+    ],
+    [
+      "P063",
+      "C014"
+    ],
+    [
+      "P064",
+      "C007"
+    ],
+    [
+      "P065",
+      "C015"
+    ],
+    [
+      "P066",
+      "C016"
+    ],
+    [
+      "P067",
+      "C017"
+    ],
+    [
+      "P068",
+      "C017"
+    ],
+    [
+      "P069",
+      "C018"
+    ],
+    [
+      "P070",
+      "C017"
+    ]
+  ],
+  "pToA": [
+    [
+      "P001",
+      "ADV001"
+    ],
+    [
+      "P001",
+      "ADV002"
+    ],
+    [
+      "P001",
+      "ADV012"
+    ],
+    [
+      "P001",
+      "ADV014"
+    ],
+    [
+      "P001",
+      "ADV015"
+    ],
+    [
+      "P001",
+      "ADV024"
+    ],
+    [
+      "P001",
+      "ADV032"
+    ],
+    [
+      "P001",
+      "ADV124"
+    ],
+    [
+      "P001",
+      "ADV125"
+    ],
+    [
+      "P001",
+      "ADV126"
+    ],
+    [
+      "P002",
+      "ADV003"
+    ],
+    [
+      "P002",
+      "ADV010"
+    ],
+    [
+      "P002",
+      "ADV023"
+    ],
+    [
+      "P002",
+      "ADV024"
+    ],
+    [
+      "P002",
+      "ADV032"
+    ],
+    [
+      "P002",
+      "ADV124"
+    ],
+    [
+      "P002",
+      "ADV125"
+    ],
+    [
+      "P002",
+      "ADV126"
+    ],
+    [
+      "P002",
+      "ADV127"
+    ],
+    [
+      "P003",
+      "ADV006"
+    ],
+    [
+      "P003",
+      "ADV018"
+    ],
+    [
+      "P003",
+      "ADV024"
+    ],
+    [
+      "P003",
+      "ADV028"
+    ],
+    [
+      "P003",
+      "ADV029"
+    ],
+    [
+      "P004",
+      "ADV024"
+    ],
+    [
+      "P004",
+      "ADV031"
+    ],
+    [
+      "P004",
+      "ADV147"
+    ],
+    [
+      "P005",
+      "ADV026"
+    ],
+    [
+      "P005",
+      "ADV029"
+    ],
+    [
+      "P005",
+      "ADV086"
+    ],
+    [
+      "P005",
+      "ADV087"
+    ],
+    [
+      "P005",
+      "ADV088"
+    ],
+    [
+      "P006",
+      "ADV003"
+    ],
+    [
+      "P006",
+      "ADV010"
+    ],
+    [
+      "P006",
+      "ADV011"
+    ],
+    [
+      "P006",
+      "ADV014"
+    ],
+    [
+      "P006",
+      "ADV015"
+    ],
+    [
+      "P006",
+      "ADV016"
+    ],
+    [
+      "P006",
+      "ADV018"
+    ],
+    [
+      "P006",
+      "ADV024"
+    ],
+    [
+      "P006",
+      "ADV125"
+    ],
+    [
+      "P006",
+      "ADV127"
+    ],
+    [
+      "P007",
+      "ADV004"
+    ],
+    [
+      "P007",
+      "ADV008"
+    ],
+    [
+      "P007",
+      "ADV024"
+    ],
+    [
+      "P007",
+      "ADV025"
+    ],
+    [
+      "P007",
+      "ADV026"
+    ],
+    [
+      "P007",
+      "ADV028"
+    ],
+    [
+      "P007",
+      "ADV076"
+    ],
+    [
+      "P007",
+      "ADV122"
+    ],
+    [
+      "P008",
+      "ADV001"
+    ],
+    [
+      "P008",
+      "ADV003"
+    ],
+    [
+      "P008",
+      "ADV024"
+    ],
+    [
+      "P008",
+      "ADV025"
+    ],
+    [
+      "P008",
+      "ADV026"
+    ],
+    [
+      "P008",
+      "ADV028"
+    ],
+    [
+      "P008",
+      "ADV076"
+    ],
+    [
+      "P008",
+      "ADV122"
+    ],
+    [
+      "P009",
+      "ADV024"
+    ],
+    [
+      "P009",
+      "ADV025"
+    ],
+    [
+      "P009",
+      "ADV026"
+    ],
+    [
+      "P009",
+      "ADV028"
+    ],
+    [
+      "P009",
+      "ADV062"
+    ],
+    [
+      "P009",
+      "ADV064"
+    ],
+    [
+      "P010",
+      "ADV024"
+    ],
+    [
+      "P010",
+      "ADV025"
+    ],
+    [
+      "P010",
+      "ADV026"
+    ],
+    [
+      "P010",
+      "ADV028"
+    ],
+    [
+      "P010",
+      "ADV032"
+    ],
+    [
+      "P011",
+      "ADV038"
+    ],
+    [
+      "P011",
+      "ADV048"
+    ],
+    [
+      "P011",
+      "ADV054"
+    ],
+    [
+      "P011",
+      "ADV055"
+    ],
+    [
+      "P012",
+      "ADV032"
+    ],
+    [
+      "P012",
+      "ADV042"
+    ],
+    [
+      "P012",
+      "ADV051"
+    ],
+    [
+      "P012",
+      "ADV054"
+    ],
+    [
+      "P012",
+      "ADV055"
+    ],
+    [
+      "P013",
+      "ADV020"
+    ],
+    [
+      "P013",
+      "ADV051"
+    ],
+    [
+      "P013",
+      "ADV053"
+    ],
+    [
+      "P014",
+      "ADV026"
+    ],
+    [
+      "P014",
+      "ADV042"
+    ],
+    [
+      "P014",
+      "ADV057"
+    ],
+    [
+      "P014",
+      "ADV058"
+    ],
+    [
+      "P015",
+      "ADV032"
+    ],
+    [
+      "P015",
+      "ADV042"
+    ],
+    [
+      "P015",
+      "ADV048"
+    ],
+    [
+      "P015",
+      "ADV059"
+    ],
+    [
+      "P015",
+      "ADV147"
+    ],
+    [
+      "P016",
+      "ADV026"
+    ],
+    [
+      "P016",
+      "ADV042"
+    ],
+    [
+      "P016",
+      "ADV054"
+    ],
+    [
+      "P016",
+      "ADV055"
+    ],
+    [
+      "P017",
+      "ADV001"
+    ],
+    [
+      "P017",
+      "ADV008"
+    ],
+    [
+      "P017",
+      "ADV042"
+    ],
+    [
+      "P017",
+      "ADV048"
+    ],
+    [
+      "P017",
+      "ADV054"
+    ],
+    [
+      "P017",
+      "ADV055"
+    ],
+    [
+      "P017",
+      "ADV073"
+    ],
+    [
+      "P018",
+      "ADV001"
+    ],
+    [
+      "P018",
+      "ADV008"
+    ],
+    [
+      "P018",
+      "ADV042"
+    ],
+    [
+      "P018",
+      "ADV054"
+    ],
+    [
+      "P018",
+      "ADV055"
+    ],
+    [
+      "P018",
+      "ADV073"
+    ],
+    [
+      "P019",
+      "ADV043"
+    ],
+    [
+      "P019",
+      "ADV046"
+    ],
+    [
+      "P019",
+      "ADV047"
+    ],
+    [
+      "P019",
+      "ADV051"
+    ],
+    [
+      "P019",
+      "ADV054"
+    ],
+    [
+      "P020",
+      "ADV018"
+    ],
+    [
+      "P020",
+      "ADV032"
+    ],
+    [
+      "P020",
+      "ADV066"
+    ],
+    [
+      "P020",
+      "ADV067"
+    ],
+    [
+      "P021",
+      "ADV007"
+    ],
+    [
+      "P021",
+      "ADV008"
+    ],
+    [
+      "P021",
+      "ADV029"
+    ],
+    [
+      "P021",
+      "ADV066"
+    ],
+    [
+      "P021",
+      "ADV067"
+    ],
+    [
+      "P021",
+      "ADV068"
+    ],
+    [
+      "P021",
+      "ADV069"
+    ],
+    [
+      "P022",
+      "ADV024"
+    ],
+    [
+      "P022",
+      "ADV062"
+    ],
+    [
+      "P022",
+      "ADV063"
+    ],
+    [
+      "P022",
+      "ADV066"
+    ],
+    [
+      "P022",
+      "ADV067"
+    ],
+    [
+      "P022",
+      "ADV069"
+    ],
+    [
+      "P023",
+      "ADV024"
+    ],
+    [
+      "P023",
+      "ADV046"
+    ],
+    [
+      "P023",
+      "ADV066"
+    ],
+    [
+      "P023",
+      "ADV068"
+    ],
+    [
+      "P023",
+      "ADV069"
+    ],
+    [
+      "P024",
+      "ADV024"
+    ],
+    [
+      "P024",
+      "ADV066"
+    ],
+    [
+      "P024",
+      "ADV068"
+    ],
+    [
+      "P024",
+      "ADV069"
+    ],
+    [
+      "P025",
+      "ADV069"
+    ],
+    [
+      "P025",
+      "ADV087"
+    ],
+    [
+      "P025",
+      "ADV088"
+    ],
+    [
+      "P025",
+      "ADV091"
+    ],
+    [
+      "P025",
+      "ADV092"
+    ],
+    [
+      "P026",
+      "ADV003"
+    ],
+    [
+      "P026",
+      "ADV006"
+    ],
+    [
+      "P026",
+      "ADV022"
+    ],
+    [
+      "P026",
+      "ADV023"
+    ],
+    [
+      "P026",
+      "ADV034"
+    ],
+    [
+      "P026",
+      "ADV037"
+    ],
+    [
+      "P027",
+      "ADV028"
+    ],
+    [
+      "P027",
+      "ADV034"
+    ],
+    [
+      "P027",
+      "ADV035"
+    ],
+    [
+      "P027",
+      "ADV096"
+    ],
+    [
+      "P027",
+      "ADV100"
+    ],
+    [
+      "P027",
+      "ADV143"
+    ],
+    [
+      "P028",
+      "ADV001"
+    ],
+    [
+      "P028",
+      "ADV008"
+    ],
+    [
+      "P028",
+      "ADV025"
+    ],
+    [
+      "P028",
+      "ADV032"
+    ],
+    [
+      "P028",
+      "ADV034"
+    ],
+    [
+      "P029",
+      "ADV023"
+    ],
+    [
+      "P029",
+      "ADV032"
+    ],
+    [
+      "P029",
+      "ADV034"
+    ],
+    [
+      "P029",
+      "ADV039"
+    ],
+    [
+      "P030",
+      "ADV032"
+    ],
+    [
+      "P030",
+      "ADV034"
+    ],
+    [
+      "P030",
+      "ADV043"
+    ],
+    [
+      "P031",
+      "ADV025"
+    ],
+    [
+      "P031",
+      "ADV031"
+    ],
+    [
+      "P031",
+      "ADV042"
+    ],
+    [
+      "P032",
+      "ADV001"
+    ],
+    [
+      "P032",
+      "ADV023"
+    ],
+    [
+      "P032",
+      "ADV024"
+    ],
+    [
+      "P032",
+      "ADV130"
+    ],
+    [
+      "P033",
+      "ADV009"
+    ],
+    [
+      "P033",
+      "ADV012"
+    ],
+    [
+      "P033",
+      "ADV013"
+    ],
+    [
+      "P033",
+      "ADV024"
+    ],
+    [
+      "P033",
+      "ADV026"
+    ],
+    [
+      "P033",
+      "ADV028"
+    ],
+    [
+      "P033",
+      "ADV029"
+    ],
+    [
+      "P033",
+      "ADV080"
+    ],
+    [
+      "P034",
+      "ADV014"
+    ],
+    [
+      "P034",
+      "ADV016"
+    ],
+    [
+      "P034",
+      "ADV024"
+    ],
+    [
+      "P034",
+      "ADV022"
+    ],
+    [
+      "P034",
+      "ADV077"
+    ],
+    [
+      "P035",
+      "ADV018"
+    ],
+    [
+      "P035",
+      "ADV010"
+    ],
+    [
+      "P035",
+      "ADV024"
+    ],
+    [
+      "P035",
+      "ADV077"
+    ],
+    [
+      "P035",
+      "ADV128"
+    ],
+    [
+      "P036",
+      "ADV017"
+    ],
+    [
+      "P036",
+      "ADV018"
+    ],
+    [
+      "P036",
+      "ADV019"
+    ],
+    [
+      "P036",
+      "ADV024"
+    ],
+    [
+      "P037",
+      "ADV024"
+    ],
+    [
+      "P037",
+      "ADV049"
+    ],
+    [
+      "P037",
+      "ADV060"
+    ],
+    [
+      "P037",
+      "ADV077"
+    ],
+    [
+      "P037",
+      "ADV093"
+    ],
+    [
+      "P038",
+      "ADV024"
+    ],
+    [
+      "P038",
+      "ADV077"
+    ],
+    [
+      "P038",
+      "ADV145"
+    ],
+    [
+      "P039",
+      "ADV024"
+    ],
+    [
+      "P039",
+      "ADV026"
+    ],
+    [
+      "P039",
+      "ADV032"
+    ],
+    [
+      "P039",
+      "ADV043"
+    ],
+    [
+      "P039",
+      "ADV077"
+    ],
+    [
+      "P040",
+      "ADV024"
+    ],
+    [
+      "P040",
+      "ADV026"
+    ],
+    [
+      "P040",
+      "ADV032"
+    ],
+    [
+      "P040",
+      "ADV077"
+    ],
+    [
+      "P041",
+      "ADV024"
+    ],
+    [
+      "P041",
+      "ADV026"
+    ],
+    [
+      "P041",
+      "ADV032"
+    ],
+    [
+      "P041",
+      "ADV077"
+    ],
+    [
+      "P042",
+      "ADV024"
+    ],
+    [
+      "P042",
+      "ADV026"
+    ],
+    [
+      "P042",
+      "ADV032"
+    ],
+    [
+      "P042",
+      "ADV077"
+    ],
+    [
+      "P043",
+      "ADV012"
+    ],
+    [
+      "P043",
+      "ADV014"
+    ],
+    [
+      "P043",
+      "ADV016"
+    ],
+    [
+      "P043",
+      "ADV024"
+    ],
+    [
+      "P043",
+      "ADV071"
+    ],
+    [
+      "P044",
+      "ADV010"
+    ],
+    [
+      "P044",
+      "ADV011"
+    ],
+    [
+      "P044",
+      "ADV024"
+    ],
+    [
+      "P044",
+      "ADV071"
+    ],
+    [
+      "P045",
+      "ADV014"
+    ],
+    [
+      "P045",
+      "ADV018"
+    ],
+    [
+      "P045",
+      "ADV024"
+    ],
+    [
+      "P045",
+      "ADV032"
+    ],
+    [
+      "P045",
+      "ADV071"
+    ],
+    [
+      "P046",
+      "ADV032"
+    ],
+    [
+      "P046",
+      "ADV071"
+    ],
+    [
+      "P046",
+      "ADV072"
+    ],
+    [
+      "P046",
+      "ADV094"
+    ],
+    [
+      "P046",
+      "ADV102"
+    ],
+    [
+      "P047",
+      "ADV032"
+    ],
+    [
+      "P047",
+      "ADV042"
+    ],
+    [
+      "P047",
+      "ADV071"
+    ],
+    [
+      "P048",
+      "ADV005"
+    ],
+    [
+      "P048",
+      "ADV032"
+    ],
+    [
+      "P048",
+      "ADV063"
+    ],
+    [
+      "P048",
+      "ADV071"
+    ],
+    [
+      "P048",
+      "ADV121"
+    ],
+    [
+      "P049",
+      "ADV024"
+    ],
+    [
+      "P049",
+      "ADV031"
+    ],
+    [
+      "P049",
+      "ADV032"
+    ],
+    [
+      "P049",
+      "ADV071"
+    ],
+    [
+      "P050",
+      "ADV024"
+    ],
+    [
+      "P050",
+      "ADV029"
+    ],
+    [
+      "P050",
+      "ADV042"
+    ],
+    [
+      "P050",
+      "ADV045"
+    ],
+    [
+      "P050",
+      "ADV068"
+    ],
+    [
+      "P050",
+      "ADV095"
+    ],
+    [
+      "P050",
+      "ADV096"
+    ],
+    [
+      "P050",
+      "ADV098"
+    ],
+    [
+      "P051",
+      "ADV025"
+    ],
+    [
+      "P051",
+      "ADV027"
+    ],
+    [
+      "P051",
+      "ADV029"
+    ],
+    [
+      "P051",
+      "ADV031"
+    ],
+    [
+      "P051",
+      "ADV043"
+    ],
+    [
+      "P052",
+      "ADV013"
+    ],
+    [
+      "P052",
+      "ADV017"
+    ],
+    [
+      "P052",
+      "ADV032"
+    ],
+    [
+      "P052",
+      "ADV042"
+    ],
+    [
+      "P053",
+      "ADV032"
+    ],
+    [
+      "P053",
+      "ADV042"
+    ],
+    [
+      "P053",
+      "ADV094"
+    ],
+    [
+      "P053",
+      "ADV132"
+    ],
+    [
+      "P053",
+      "ADV135"
+    ],
+    [
+      "P053",
+      "ADV136"
+    ],
+    [
+      "P053",
+      "ADV137"
+    ],
+    [
+      "P053",
+      "ADV138"
+    ],
+    [
+      "P053",
+      "ADV139"
+    ],
+    [
+      "P054",
+      "ADV027"
+    ],
+    [
+      "P054",
+      "ADV032"
+    ],
+    [
+      "P054",
+      "ADV042"
+    ],
+    [
+      "P054",
+      "ADV134"
+    ],
+    [
+      "P055",
+      "ADV024"
+    ],
+    [
+      "P055",
+      "ADV031"
+    ],
+    [
+      "P055",
+      "ADV071"
+    ],
+    [
+      "P055",
+      "ADV072"
+    ],
+    [
+      "P055",
+      "ADV082"
+    ],
+    [
+      "P056",
+      "ADV048"
+    ],
+    [
+      "P056",
+      "ADV049"
+    ],
+    [
+      "P056",
+      "ADV052"
+    ],
+    [
+      "P056",
+      "ADV053"
+    ],
+    [
+      "P056",
+      "ADV073"
+    ],
+    [
+      "P056",
+      "ADV076"
+    ],
+    [
+      "P056",
+      "ADV077"
+    ],
+    [
+      "P056",
+      "ADV079"
+    ],
+    [
+      "P056",
+      "ADV082"
+    ],
+    [
+      "P057",
+      "ADV025"
+    ],
+    [
+      "P057",
+      "ADV031"
+    ],
+    [
+      "P057",
+      "ADV043"
+    ],
+    [
+      "P057",
+      "ADV076"
+    ],
+    [
+      "P057",
+      "ADV077"
+    ],
+    [
+      "P057",
+      "ADV082"
+    ],
+    [
+      "P057",
+      "ADV083"
+    ],
+    [
+      "P058",
+      "ADV042"
+    ],
+    [
+      "P058",
+      "ADV043"
+    ],
+    [
+      "P058",
+      "ADV048"
+    ],
+    [
+      "P058",
+      "ADV050"
+    ],
+    [
+      "P058",
+      "ADV071"
+    ],
+    [
+      "P058",
+      "ADV082"
+    ],
+    [
+      "P059",
+      "ADV032"
+    ],
+    [
+      "P059",
+      "ADV063"
+    ],
+    [
+      "P059",
+      "ADV071"
+    ],
+    [
+      "P059",
+      "ADV076"
+    ],
+    [
+      "P059",
+      "ADV077"
+    ],
+    [
+      "P059",
+      "ADV082"
+    ],
+    [
+      "P059",
+      "ADV131"
+    ],
+    [
+      "P059",
+      "ADV140"
+    ],
+    [
+      "P059",
+      "ADV141"
+    ],
+    [
+      "P059",
+      "ADV142"
+    ],
+    [
+      "P060",
+      "ADV024"
+    ],
+    [
+      "P060",
+      "ADV025"
+    ],
+    [
+      "P060",
+      "ADV035"
+    ],
+    [
+      "P060",
+      "ADV048"
+    ],
+    [
+      "P060",
+      "ADV049"
+    ],
+    [
+      "P060",
+      "ADV055"
+    ],
+    [
+      "P060",
+      "ADV058"
+    ],
+    [
+      "P061",
+      "ADV024"
+    ],
+    [
+      "P061",
+      "ADV025"
+    ],
+    [
+      "P061",
+      "ADV035"
+    ],
+    [
+      "P061",
+      "ADV048"
+    ],
+    [
+      "P061",
+      "ADV049"
+    ],
+    [
+      "P061",
+      "ADV055"
+    ],
+    [
+      "P061",
+      "ADV058"
+    ],
+    [
+      "P062",
+      "ADV024"
+    ],
+    [
+      "P062",
+      "ADV028"
+    ],
+    [
+      "P062",
+      "ADV066"
+    ],
+    [
+      "P063",
+      "ADV001"
+    ],
+    [
+      "P063",
+      "ADV008"
+    ],
+    [
+      "P063",
+      "ADV030"
+    ],
+    [
+      "P063",
+      "ADV083"
+    ],
+    [
+      "P064",
+      "ADV025"
+    ],
+    [
+      "P064",
+      "ADV029"
+    ],
+    [
+      "P064",
+      "ADV031"
+    ],
+    [
+      "P064",
+      "ADV043"
+    ],
+    [
+      "P064",
+      "ADV045"
+    ],
+    [
+      "P065",
+      "ADV024"
+    ],
+    [
+      "P065",
+      "ADV031"
+    ],
+    [
+      "P065",
+      "ADV032"
+    ],
+    [
+      "P065",
+      "ADV097"
+    ],
+    [
+      "P065",
+      "ADV157"
+    ],
+    [
+      "P066",
+      "ADV105"
+    ],
+    [
+      "P066",
+      "ADV120"
+    ],
+    [
+      "P067",
+      "ADV048"
+    ],
+    [
+      "P067",
+      "ADV059"
+    ],
+    [
+      "P067",
+      "ADV106"
+    ],
+    [
+      "P067",
+      "ADV108"
+    ],
+    [
+      "P067",
+      "ADV117"
+    ],
+    [
+      "P068",
+      "ADV047"
+    ],
+    [
+      "P068",
+      "ADV048"
+    ],
+    [
+      "P068",
+      "ADV106"
+    ],
+    [
+      "P068",
+      "ADV109"
+    ],
+    [
+      "P068",
+      "ADV118"
+    ],
+    [
+      "P069",
+      "ADV024"
+    ],
+    [
+      "P069",
+      "ADV032"
+    ],
+    [
+      "P069",
+      "ADV043"
+    ],
+    [
+      "P069",
+      "ADV108"
+    ],
+    [
+      "P069",
+      "ADV111"
+    ],
+    [
+      "P069",
+      "ADV113"
+    ],
+    [
+      "P069",
+      "ADV123"
+    ],
+    [
+      "P070",
+      "ADV048"
+    ],
+    [
+      "P070",
+      "ADV059"
+    ],
+    [
+      "P070",
+      "ADV108"
+    ],
+    [
+      "P070",
+      "ADV114"
+    ],
+    [
+      "P070",
+      "ADV115"
+    ],
+    [
+      "P070",
+      "ADV116"
+    ],
+    [
+      "P070",
+      "ADV119"
+    ],
+    [
+      "P070",
+      "ADV123"
+    ],
+    [
+      "P070",
+      "ADV165"
+    ],
+    [
+      "P070",
+      "ADV166"
+    ]
+  ],
+  "pToI": [
+    [
+      "P001",
+      "HI001"
+    ],
+    [
+      "P001",
+      "HI002"
+    ],
+    [
+      "P001",
+      "HI003"
+    ],
+    [
+      "P001",
+      "HI004"
+    ],
+    [
+      "P002",
+      "HI001"
+    ],
+    [
+      "P002",
+      "HI002"
+    ],
+    [
+      "P002",
+      "HI003"
+    ],
+    [
+      "P003",
+      "HI001"
+    ],
+    [
+      "P003",
+      "HI002"
+    ],
+    [
+      "P003",
+      "HI003"
+    ],
+    [
+      "P003",
+      "HI005"
+    ],
+    [
+      "P004",
+      "HI001"
+    ],
+    [
+      "P004",
+      "HI006"
+    ],
+    [
+      "P004",
+      "HI007"
+    ],
+    [
+      "P005",
+      "HI001"
+    ],
+    [
+      "P005",
+      "HI006"
+    ],
+    [
+      "P005",
+      "HI007"
+    ],
+    [
+      "P005",
+      "HI008"
+    ],
+    [
+      "P006",
+      "HI002"
+    ],
+    [
+      "P006",
+      "HI003"
+    ],
+    [
+      "P006",
+      "HI001"
+    ],
+    [
+      "P007",
+      "HI001"
+    ],
+    [
+      "P007",
+      "HI006"
+    ],
+    [
+      "P007",
+      "HI007"
+    ],
+    [
+      "P007",
+      "HI009"
+    ],
+    [
+      "P008",
+      "HI001"
+    ],
+    [
+      "P008",
+      "HI006"
+    ],
+    [
+      "P008",
+      "HI007"
+    ],
+    [
+      "P008",
+      "HI009"
+    ],
+    [
+      "P009",
+      "HI001"
+    ],
+    [
+      "P009",
+      "HI006"
+    ],
+    [
+      "P009",
+      "HI007"
+    ],
+    [
+      "P009",
+      "HI010"
+    ],
+    [
+      "P010",
+      "HI011"
+    ],
+    [
+      "P010",
+      "HI007"
+    ],
+    [
+      "P010",
+      "HI006"
+    ],
+    [
+      "P010",
+      "HI009"
+    ],
+    [
+      "P011",
+      "HI012"
+    ],
+    [
+      "P011",
+      "HI013"
+    ],
+    [
+      "P012",
+      "HI012"
+    ],
+    [
+      "P012",
+      "HI014"
+    ],
+    [
+      "P012",
+      "HI015"
+    ],
+    [
+      "P012",
+      "HI005"
+    ],
+    [
+      "P013",
+      "HI012"
+    ],
+    [
+      "P013",
+      "HI015"
+    ],
+    [
+      "P013",
+      "HI016"
+    ],
+    [
+      "P014",
+      "HI012"
+    ],
+    [
+      "P014",
+      "HI017"
+    ],
+    [
+      "P015",
+      "HI018"
+    ],
+    [
+      "P015",
+      "HI019"
+    ],
+    [
+      "P015",
+      "HI020"
+    ],
+    [
+      "P016",
+      "HI014"
+    ],
+    [
+      "P016",
+      "HI012"
+    ],
+    [
+      "P016",
+      "HI021"
+    ],
+    [
+      "P017",
+      "HI022"
+    ],
+    [
+      "P017",
+      "HI023"
+    ],
+    [
+      "P017",
+      "HI024"
+    ],
+    [
+      "P018",
+      "HI022"
+    ],
+    [
+      "P018",
+      "HI023"
+    ],
+    [
+      "P018",
+      "HI024"
+    ],
+    [
+      "P019",
+      "HI025"
+    ],
+    [
+      "P019",
+      "HI026"
+    ],
+    [
+      "P019",
+      "HI005"
+    ],
+    [
+      "P020",
+      "HI027"
+    ],
+    [
+      "P020",
+      "HI013"
+    ],
+    [
+      "P020",
+      "HI028"
+    ],
+    [
+      "P021",
+      "HI029"
+    ],
+    [
+      "P021",
+      "HI030"
+    ],
+    [
+      "P021",
+      "HI031"
+    ],
+    [
+      "P021",
+      "HI028"
+    ],
+    [
+      "P022",
+      "HI032"
+    ],
+    [
+      "P022",
+      "HI033"
+    ],
+    [
+      "P022",
+      "HI007"
+    ],
+    [
+      "P022",
+      "HI028"
+    ],
+    [
+      "P023",
+      "HI033"
+    ],
+    [
+      "P023",
+      "HI007"
+    ],
+    [
+      "P023",
+      "HI028"
+    ],
+    [
+      "P023",
+      "HI009"
+    ],
+    [
+      "P024",
+      "HI032"
+    ],
+    [
+      "P024",
+      "HI033"
+    ],
+    [
+      "P024",
+      "HI007"
+    ],
+    [
+      "P024",
+      "HI028"
+    ],
+    [
+      "P025",
+      "HI033"
+    ],
+    [
+      "P025",
+      "HI007"
+    ],
+    [
+      "P025",
+      "HI034"
+    ],
+    [
+      "P025",
+      "HI028"
+    ],
+    [
+      "P026",
+      "HI036"
+    ],
+    [
+      "P026",
+      "HI037"
+    ],
+    [
+      "P027",
+      "HI036"
+    ],
+    [
+      "P027",
+      "HI038"
+    ],
+    [
+      "P027",
+      "HI005"
+    ],
+    [
+      "P028",
+      "HI036"
+    ],
+    [
+      "P028",
+      "HI037"
+    ],
+    [
+      "P029",
+      "HI036"
+    ],
+    [
+      "P029",
+      "HI037"
+    ],
+    [
+      "P029",
+      "HI039"
+    ],
+    [
+      "P029",
+      "HI040"
+    ],
+    [
+      "P030",
+      "HI036"
+    ],
+    [
+      "P030",
+      "HI037"
+    ],
+    [
+      "P030",
+      "HI016"
+    ],
+    [
+      "P030",
+      "HI034"
+    ],
+    [
+      "P031",
+      "HI041"
+    ],
+    [
+      "P031",
+      "HI036"
+    ],
+    [
+      "P031",
+      "HI042"
+    ],
+    [
+      "P032",
+      "HI043"
+    ],
+    [
+      "P033",
+      "HI044"
+    ],
+    [
+      "P033",
+      "HI043"
+    ],
+    [
+      "P033",
+      "HI045"
+    ],
+    [
+      "P034",
+      "HI044"
+    ],
+    [
+      "P034",
+      "HI043"
+    ],
+    [
+      "P034",
+      "HI046"
+    ],
+    [
+      "P035",
+      "HI043"
+    ],
+    [
+      "P035",
+      "HI047"
+    ],
+    [
+      "P036",
+      "HI043"
+    ],
+    [
+      "P036",
+      "HI048"
+    ],
+    [
+      "P037",
+      "HI043"
+    ],
+    [
+      "P037",
+      "HI049"
+    ],
+    [
+      "P038",
+      "HI043"
+    ],
+    [
+      "P038",
+      "HI050"
+    ],
+    [
+      "P039",
+      "HI043"
+    ],
+    [
+      "P039",
+      "HI034"
+    ],
+    [
+      "P040",
+      "HI043"
+    ],
+    [
+      "P040",
+      "HI051"
+    ],
+    [
+      "P041",
+      "HI043"
+    ],
+    [
+      "P041",
+      "HI052"
+    ],
+    [
+      "P042",
+      "HI043"
+    ],
+    [
+      "P042",
+      "HI053"
+    ],
+    [
+      "P043",
+      "HI054"
+    ],
+    [
+      "P043",
+      "HI055"
+    ],
+    [
+      "P043",
+      "HI026"
+    ],
+    [
+      "P044",
+      "HI054"
+    ],
+    [
+      "P044",
+      "HI056"
+    ],
+    [
+      "P045",
+      "HI054"
+    ],
+    [
+      "P045",
+      "HI057"
+    ],
+    [
+      "P045",
+      "HI058"
+    ],
+    [
+      "P046",
+      "HI054"
+    ],
+    [
+      "P046",
+      "HI059"
+    ],
+    [
+      "P047",
+      "HI054"
+    ],
+    [
+      "P047",
+      "HI060"
+    ],
+    [
+      "P047",
+      "HI019"
+    ],
+    [
+      "P048",
+      "HI054"
+    ],
+    [
+      "P048",
+      "HI061"
+    ],
+    [
+      "P048",
+      "HI062"
+    ],
+    [
+      "P049",
+      "HI054"
+    ],
+    [
+      "P049",
+      "HI063"
+    ],
+    [
+      "P050",
+      "HI064"
+    ],
+    [
+      "P050",
+      "HI008"
+    ],
+    [
+      "P050",
+      "HI005"
+    ],
+    [
+      "P050",
+      "HI065"
+    ],
+    [
+      "P051",
+      "HI005"
+    ],
+    [
+      "P051",
+      "HI026"
+    ],
+    [
+      "P051",
+      "HI019"
+    ],
+    [
+      "P051",
+      "HI066"
+    ],
+    [
+      "P052",
+      "HI019"
+    ],
+    [
+      "P052",
+      "HI067"
+    ],
+    [
+      "P052",
+      "HI068"
+    ],
+    [
+      "P053",
+      "HI069"
+    ],
+    [
+      "P053",
+      "HI005"
+    ],
+    [
+      "P054",
+      "HI070"
+    ],
+    [
+      "P054",
+      "HI005"
+    ],
+    [
+      "P055",
+      "HI071"
+    ],
+    [
+      "P055",
+      "HI007"
+    ],
+    [
+      "P055",
+      "HI072"
+    ],
+    [
+      "P055",
+      "HI009"
+    ],
+    [
+      "P056",
+      "HI034"
+    ],
+    [
+      "P056",
+      "HI074"
+    ],
+    [
+      "P056",
+      "HI073"
+    ],
+    [
+      "P057",
+      "HI075"
+    ],
+    [
+      "P057",
+      "HI013"
+    ],
+    [
+      "P057",
+      "HI005"
+    ],
+    [
+      "P057",
+      "HI073"
+    ],
+    [
+      "P058",
+      "HI025"
+    ],
+    [
+      "P058",
+      "HI076"
+    ],
+    [
+      "P058",
+      "HI074"
+    ],
+    [
+      "P058",
+      "HI073"
+    ],
+    [
+      "P059",
+      "HI016"
+    ],
+    [
+      "P059",
+      "HI077"
+    ],
+    [
+      "P059",
+      "HI078"
+    ],
+    [
+      "P059",
+      "HI073"
+    ],
+    [
+      "P060",
+      "HI026"
+    ],
+    [
+      "P060",
+      "HI012"
+    ],
+    [
+      "P060",
+      "HI079"
+    ],
+    [
+      "P061",
+      "HI026"
+    ],
+    [
+      "P061",
+      "HI012"
+    ],
+    [
+      "P061",
+      "HI080"
+    ],
+    [
+      "P062",
+      "HI011"
+    ],
+    [
+      "P062",
+      "HI081"
+    ],
+    [
+      "P063",
+      "HI082"
+    ],
+    [
+      "P063",
+      "HI083"
+    ],
+    [
+      "P063",
+      "HI084"
+    ],
+    [
+      "P064",
+      "HI085"
+    ],
+    [
+      "P064",
+      "HI086"
+    ],
+    [
+      "P064",
+      "HI087"
+    ],
+    [
+      "P065",
+      "HI088"
+    ],
+    [
+      "P066",
+      "HI025"
+    ],
+    [
+      "P066",
+      "HI089"
+    ],
+    [
+      "P067",
+      "HI090"
+    ],
+    [
+      "P067",
+      "HI025"
+    ],
+    [
+      "P068",
+      "HI025"
+    ],
+    [
+      "P068",
+      "HI091"
+    ],
+    [
+      "P068",
+      "HI092"
+    ],
+    [
+      "P069",
+      "HI025"
+    ],
+    [
+      "P069",
+      "HI093"
+    ],
+    [
+      "P070",
+      "HI094"
+    ],
+    [
+      "P070",
+      "HI095"
+    ],
+    [
+      "P070",
+      "HI073"
+    ]
+  ],
+  "cToA": [
+    [
+      "A9",
+      "ADV024"
+    ],
+    [
+      "A9",
+      "ADV025"
+    ],
+    [
+      "A9",
+      "ADV027"
+    ],
+    [
+      "A9",
+      "ADV028"
+    ],
+    [
+      "A9",
+      "ADV097"
+    ],
+    [
+      "B9",
+      "ADV031"
+    ],
+    [
+      "B9",
+      "ADV032"
+    ],
+    [
+      "B9",
+      "ADV033"
+    ],
+    [
+      "B9",
+      "ADV035"
+    ],
+    [
+      "B9",
+      "ADV036"
+    ],
+    [
+      "B9",
+      "ADV154"
+    ],
+    [
+      "C9",
+      "ADV038"
+    ],
+    [
+      "C9",
+      "ADV039"
+    ],
+    [
+      "C9",
+      "ADV040"
+    ],
+    [
+      "C9",
+      "ADV041"
+    ],
+    [
+      "C9",
+      "ADV042"
+    ],
+    [
+      "C9",
+      "ADV071"
+    ],
+    [
+      "C9",
+      "ADV096"
+    ],
+    [
+      "C9",
+      "ADV098"
+    ],
+    [
+      "D9",
+      "ADV047"
+    ],
+    [
+      "D9",
+      "ADV051"
+    ],
+    [
+      "D9",
+      "ADV052"
+    ],
+    [
+      "D9",
+      "ADV053"
+    ],
+    [
+      "D9",
+      "ADV054"
+    ],
+    [
+      "D9",
+      "ADV055"
+    ],
+    [
+      "D9",
+      "ADV056"
+    ],
+    [
+      "D9",
+      "ADV058"
+    ],
+    [
+      "E9",
+      "ADV039"
+    ],
+    [
+      "E9",
+      "ADV040"
+    ],
+    [
+      "E9",
+      "ADV071"
+    ],
+    [
+      "E9",
+      "ADV072"
+    ],
+    [
+      "E9",
+      "ADV073"
+    ],
+    [
+      "E9",
+      "ADV074"
+    ],
+    [
+      "E9",
+      "ADV075"
+    ],
+    [
+      "E9",
+      "ADV076"
+    ],
+    [
+      "E9",
+      "ADV077"
+    ],
+    [
+      "E9",
+      "ADV078"
+    ],
+    [
+      "E9",
+      "ADV085"
+    ],
+    [
+      "F9",
+      "ADV008"
+    ],
+    [
+      "F9",
+      "ADV009"
+    ],
+    [
+      "F9",
+      "ADV130"
+    ],
+    [
+      "F9",
+      "ADV131"
+    ],
+    [
+      "F9",
+      "ADV132"
+    ],
+    [
+      "F9",
+      "ADV133"
+    ],
+    [
+      "G9",
+      "ADV130"
+    ],
+    [
+      "G9",
+      "ADV131"
+    ],
+    [
+      "G9",
+      "ADV132"
+    ],
+    [
+      "G9",
+      "ADV133"
+    ]
+  ],
+  "advantages": [
+    {
+      "id": "ADV001",
+      "name": "Lightweight Texture"
+    },
+    {
+      "id": "ADV002",
+      "name": "Milk Texture"
+    },
+    {
+      "id": "ADV003",
+      "name": "Gel Texture"
+    },
+    {
+      "id": "ADV004",
+      "name": "Cream Texture"
+    },
+    {
+      "id": "ADV005",
+      "name": "Velvet Texture"
+    },
+    {
+      "id": "ADV006",
+      "name": "Gentle Texture"
+    },
+    {
+      "id": "ADV007",
+      "name": "Comfortable Texture"
+    },
+    {
+      "id": "ADV008",
+      "name": "Quick Absorbing"
+    },
+    {
+      "id": "ADV009",
+      "name": "Non-Greasy"
+    },
+    {
+      "id": "ADV010",
+      "name": "Deep Cleansing"
+    },
+    {
+      "id": "ADV011",
+      "name": "Gentle Cleansing"
+    },
+    {
+      "id": "ADV012",
+      "name": "Makeup Cleansing"
+    },
+    {
+      "id": "ADV013",
+      "name": "Waterproof Makeup Cleansing"
+    },
+    {
+      "id": "ADV014",
+      "name": "Removes Dirt"
+    },
+    {
+      "id": "ADV015",
+      "name": "Removes Dust"
+    },
+    {
+      "id": "ADV016",
+      "name": "Removes Excess Oil"
+    },
+    {
+      "id": "ADV017",
+      "name": "Removes Sebum"
+    },
+    {
+      "id": "ADV018",
+      "name": "Removes Dead Skin Cells"
+    },
+    {
+      "id": "ADV019",
+      "name": "Pore Cleansing"
+    },
+    {
+      "id": "ADV020",
+      "name": "Comedone Cleansing"
+    },
+    {
+      "id": "ADV021",
+      "name": "Removes Makeup Residue"
+    },
+    {
+      "id": "ADV022",
+      "name": "Cleanses Without Tightness"
+    },
+    {
+      "id": "ADV023",
+      "name": "Cleanses While Moisturizing"
+    },
+    {
+      "id": "ADV024",
+      "name": "Brightening"
+    },
+    {
+      "id": "ADV025",
+      "name": "Dark Spot Reduction"
+    },
+    {
+      "id": "ADV026",
+      "name": "Acne Scar Reduction"
+    },
+    {
+      "id": "ADV027",
+      "name": "Hyperpigmentation Reduction"
+    },
+    {
+      "id": "ADV028",
+      "name": "Evens Skin Tone"
+    },
+    {
+      "id": "ADV029",
+      "name": "Smooths Skin Texture"
+    },
+    {
+      "id": "ADV030",
+      "name": "Skin Smoothing"
+    },
+    {
+      "id": "ADV031",
+      "name": "Hydrating"
+    },
+    {
+      "id": "ADV032",
+      "name": "Moisturizing"
+    },
+    {
+      "id": "ADV033",
+      "name": "Long-Lasting Hydration"
+    },
+    {
+      "id": "ADV034",
+      "name": "72-Hour Hydration"
+    },
+    {
+      "id": "ADV035",
+      "name": "Maintains Skin Moisture"
+    },
+    {
+      "id": "ADV036",
+      "name": "Moisture Retention"
+    },
+    {
+      "id": "ADV037",
+      "name": "Moisturizing After Rinsing"
+    },
+    {
+      "id": "ADV038",
+      "name": "Skin Barrier Repair"
+    },
+    {
+      "id": "ADV039",
+      "name": "Skin Barrier Protection"
+    },
+    {
+      "id": "ADV040",
+      "name": "Skin Barrier Strengthening"
+    },
+    {
+      "id": "ADV041",
+      "name": "Skin Barrier Improvement"
+    },
+    {
+      "id": "ADV042",
+      "name": "Soothing"
+    },
+    {
+      "id": "ADV043",
+      "name": "Reduces Redness"
+    },
+    {
+      "id": "ADV044",
+      "name": "Calms Sensitive Skin"
+    },
+    {
+      "id": "ADV045",
+      "name": "Reduces Skin Reactivity"
+    },
+    {
+      "id": "ADV046",
+      "name": "Sensitive Skin Friendly"
+    },
+    {
+      "id": "ADV047",
+      "name": "Acne-Prone Skin Friendly"
+    },
+    {
+      "id": "ADV048",
+      "name": "Oil Control"
+    },
+    {
+      "id": "ADV049",
+      "name": "Oil Absorption"
+    },
+    {
+      "id": "ADV050",
+      "name": "Controls Excess Sebum"
+    },
+    {
+      "id": "ADV051",
+      "name": "Acne Treatment"
+    },
+    {
+      "id": "ADV052",
+      "name": "Acne Reduction"
+    },
+    {
+      "id": "ADV053",
+      "name": "Acne Prevention"
+    },
+    {
+      "id": "ADV054",
+      "name": "Antibacterial"
+    },
+    {
+      "id": "ADV055",
+      "name": "Fights Acne-Causing Bacteria"
+    },
+    {
+      "id": "ADV056",
+      "name": "Reduces Acne Inflammation"
+    },
+    {
+      "id": "ADV057",
+      "name": "Dries Acne"
+    },
+    {
+      "id": "ADV058",
+      "name": "Calms Acne"
+    },
+    {
+      "id": "ADV059",
+      "name": "Pore Minimizing"
+    },
+    {
+      "id": "ADV060",
+      "name": "Minimizes Pore Appearance"
+    },
+    {
+      "id": "ADV061",
+      "name": "Improves Skin Texture"
+    },
+    {
+      "id": "ADV062",
+      "name": "Skin Regeneration"
+    },
+    {
+      "id": "ADV063",
+      "name": "Cell Regeneration"
+    },
+    {
+      "id": "ADV064",
+      "name": "Melanin Production Inhibition"
+    },
+    {
+      "id": "ADV065",
+      "name": "Anti-Aging"
+    },
+    {
+      "id": "ADV066",
+      "name": "Reduces Fine Lines"
+    },
+    {
+      "id": "ADV067",
+      "name": "Reduces Wrinkles"
+    },
+    {
+      "id": "ADV068",
+      "name": "Skin Firming"
+    },
+    {
+      "id": "ADV069",
+      "name": "Improves Skin Elasticity"
+    },
+    {
+      "id": "ADV070",
+      "name": "Elasticity Maintenance"
+    },
+    {
+      "id": "ADV071",
+      "name": "Antioxidant Protection"
+    },
+    {
+      "id": "ADV072",
+      "name": "Free Radical Protection"
+    },
+    {
+      "id": "ADV073",
+      "name": "UV Protection"
+    },
+    {
+      "id": "ADV074",
+      "name": "UVA Protection"
+    },
+    {
+      "id": "ADV075",
+      "name": "UVB Protection"
+    },
+    {
+      "id": "ADV076",
+      "name": "UVA/UVB Protection"
+    },
+    {
+      "id": "ADV077",
+      "name": "Blue Light Protection"
+    },
+    {
+      "id": "ADV078",
+      "name": "SPF Protection"
+    },
+    {
+      "id": "ADV079",
+      "name": "Water Resistant"
+    },
+    {
+      "id": "ADV080",
+      "name": "Outdoor Friendly"
+    },
+    {
+      "id": "ADV081",
+      "name": "Sport Friendly"
+    },
+    {
+      "id": "ADV082",
+      "name": "Alcohol Free"
+    },
+    {
+      "id": "ADV083",
+      "name": "Zero Whitecast"
+    },
+    {
+      "id": "ADV084",
+      "name": "Lightweight Sunscreen"
+    },
+    {
+      "id": "ADV085",
+      "name": "Sun Damage Protection"
+    },
+    {
+      "id": "ADV086",
+      "name": "Under-Eye Brightening"
+    },
+    {
+      "id": "ADV087",
+      "name": "Reduces Dark Circles"
+    },
+    {
+      "id": "ADV088",
+      "name": "Reduces Eye Bags"
+    },
+    {
+      "id": "ADV089",
+      "name": "Reduces Under-Eye Puffiness"
+    },
+    {
+      "id": "ADV090",
+      "name": "Under-Eye Smoothing"
+    },
+    {
+      "id": "ADV091",
+      "name": "Under-Eye Firming"
+    },
+    {
+      "id": "ADV092",
+      "name": "Instant Eye Bag Reduction"
+    },
+    {
+      "id": "ADV093",
+      "name": "Cooling Effect"
+    },
+    {
+      "id": "ADV094",
+      "name": "Refreshing"
+    },
+    {
+      "id": "ADV095",
+      "name": "Skin Energizing"
+    },
+    {
+      "id": "ADV096",
+      "name": "Healthy Skin Appearance"
+    },
+    {
+      "id": "ADV097",
+      "name": "Glow Enhancement"
+    },
+    {
+      "id": "ADV098",
+      "name": "Skin Revitalizing"
+    },
+    {
+      "id": "ADV099",
+      "name": "Makeup Preparation"
+    },
+    {
+      "id": "ADV100",
+      "name": "Skin Preparation"
+    },
+    {
+      "id": "ADV101",
+      "name": "Makeup Primer"
+    },
+    {
+      "id": "ADV102",
+      "name": "Makeup Setting"
+    },
+    {
+      "id": "ADV103",
+      "name": "Makeup Longevity"
+    },
+    {
+      "id": "ADV104",
+      "name": "Makeup Base Friendly"
+    },
+    {
+      "id": "ADV105",
+      "name": "Makeup Locking"
+    },
+    {
+      "id": "ADV106",
+      "name": "Pore Blurring"
+    },
+    {
+      "id": "ADV107",
+      "name": "Oil-Control Makeup"
+    },
+    {
+      "id": "ADV108",
+      "name": "Long-Lasting Makeup"
+    },
+    {
+      "id": "ADV109",
+      "name": "Blur Effect"
+    },
+    {
+      "id": "ADV110",
+      "name": "Minimizes Makeup Oxidation"
+    },
+    {
+      "id": "ADV111",
+      "name": "Low Oxidation"
+    },
+    {
+      "id": "ADV112",
+      "name": "Natural Finish"
+    },
+    {
+      "id": "ADV113",
+      "name": "Glow Finish"
+    },
+    {
+      "id": "ADV114",
+      "name": "Coverage"
+    },
+    {
+      "id": "ADV115",
+      "name": "Acne Scar Coverage"
+    },
+    {
+      "id": "ADV116",
+      "name": "Pore Coverage"
+    },
+    {
+      "id": "ADV117",
+      "name": "Long-Lasting 12 Hours"
+    },
+    {
+      "id": "ADV118",
+      "name": "Long-Lasting 16 Hours"
+    },
+    {
+      "id": "ADV119",
+      "name": "Long-Lasting 18 Hours"
+    },
+    {
+      "id": "ADV120",
+      "name": "Long-Lasting 24 Hours"
+    },
+    {
+      "id": "ADV121",
+      "name": "SPF 15 PA++"
+    },
+    {
+      "id": "ADV122",
+      "name": "SPF 35 PA+++"
+    },
+    {
+      "id": "ADV123",
+      "name": "SPF 40 PA+++"
+    },
+    {
+      "id": "ADV124",
+      "name": "Natural AHA"
+    },
+    {
+      "id": "ADV125",
+      "name": "Natural PHA"
+    },
+    {
+      "id": "ADV126",
+      "name": "Edelweis Extract"
+    },
+    {
+      "id": "ADV127",
+      "name": "Moistbeads Technology"
+    },
+    {
+      "id": "ADV128",
+      "name": "Creamy Whip Technology"
+    },
+    {
+      "id": "ADV129",
+      "name": "Serum Infused"
+    },
+    {
+      "id": "ADV130",
+      "name": "2-in-1 Function"
+    },
+    {
+      "id": "ADV131",
+      "name": "3-in-1 Function"
+    },
+    {
+      "id": "ADV132",
+      "name": "5-in-1 Function"
+    },
+    {
+      "id": "ADV133",
+      "name": "Multi-Functional Product"
+    },
+    {
+      "id": "ADV134",
+      "name": "Face, Body & Hair Use"
+    },
+    {
+      "id": "ADV135",
+      "name": "Toner Function"
+    },
+    {
+      "id": "ADV136",
+      "name": "Essence Function"
+    },
+    {
+      "id": "ADV137",
+      "name": "Face Mask Function"
+    },
+    {
+      "id": "ADV138",
+      "name": "Eye Mask Function"
+    },
+    {
+      "id": "ADV139",
+      "name": "Face Mist Function"
+    },
+    {
+      "id": "ADV140",
+      "name": "Primer Function"
+    },
+    {
+      "id": "ADV141",
+      "name": "Sunscreen Function"
+    },
+    {
+      "id": "ADV142",
+      "name": "Serum Function"
+    },
+    {
+      "id": "ADV143",
+      "name": "pH Balancing"
+    },
+    {
+      "id": "ADV144",
+      "name": "Maintains Natural Skin pH"
+    },
+    {
+      "id": "ADV145",
+      "name": "pH 5.0 Maintenance"
+    },
+    {
+      "id": "ADV146",
+      "name": "Skin Preparation for Skincare"
+    },
+    {
+      "id": "ADV147",
+      "name": "Enhances Skincare Absorption"
+    },
+    {
+      "id": "ADV148",
+      "name": "Enhances Skincare Benefits"
+    },
+    {
+      "id": "ADV149",
+      "name": "Comfortable After Rinsing"
+    },
+    {
+      "id": "ADV150",
+      "name": "No Tight Feeling"
+    },
+    {
+      "id": "ADV151",
+      "name": "Moisturizing After Cleansing"
+    },
+    {
+      "id": "ADV152",
+      "name": "Refreshing After Cleansing"
+    },
+    {
+      "id": "ADV153",
+      "name": "Makeup-Friendly Moisturization"
+    },
+    {
+      "id": "ADV154",
+      "name": "Long-Lasting Moisture"
+    },
+    {
+      "id": "ADV155",
+      "name": "Radicals Protection"
+    },
+    {
+      "id": "ADV156",
+      "name": "Minimizes Oxidation"
+    },
+    {
+      "id": "ADV157",
+      "name": "Smooth Makeup Application"
+    },
+    {
+      "id": "ADV158",
+      "name": "Minimizes Makeup Creasing"
+    },
+    {
+      "id": "ADV159",
+      "name": "Minimizes Makeup Settling"
+    },
+    {
+      "id": "ADV160",
+      "name": "Minimizes Oiliness"
+    },
+    {
+      "id": "ADV161",
+      "name": "Natural-Looking Makeup"
+    },
+    {
+      "id": "ADV162",
+      "name": "High Coverage"
+    },
+    {
+      "id": "ADV163",
+      "name": "Pore Smoothing"
+    },
+    {
+      "id": "ADV164",
+      "name": "Skin Tone Correction"
+    },
+    {
+      "id": "ADV165",
+      "name": "Dark Spot Coverage"
+    },
+    {
+      "id": "ADV166",
+      "name": "Acne Mark Coverage"
+    },
+    {
+      "id": "ADV167",
+      "name": "Moisturizing Makeup Finish"
+    },
+    {
+      "id": "ADV168",
+      "name": "Soothing Makeup Formula"
+    },
+    {
+      "id": "ADV169",
+      "name": "SPF-Infused Makeup"
+    },
+    {
+      "id": "ADV170",
+      "name": "Blue Light Protection Makeup"
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "HI001",
+      "name": "Edelweis Extract"
+    },
+    {
+      "id": "HI002",
+      "name": "Natural AHA"
+    },
+    {
+      "id": "HI003",
+      "name": "PHA"
+    },
+    {
+      "id": "HI004",
+      "name": "Watery Milk Texture"
+    },
+    {
+      "id": "HI005",
+      "name": "Allantoin"
+    },
+    {
+      "id": "HI006",
+      "name": "Alpha Arbutin"
+    },
+    {
+      "id": "HI007",
+      "name": "Niacinamide"
+    },
+    {
+      "id": "HI008",
+      "name": "Adenosine"
+    },
+    {
+      "id": "HI009",
+      "name": "SPF 35 PA+++"
+    },
+    {
+      "id": "HI010",
+      "name": "Brightening Peptide"
+    },
+    {
+      "id": "HI011",
+      "name": "Tranexamic Acid"
+    },
+    {
+      "id": "HI012",
+      "name": "Salicylic Acid"
+    },
+    {
+      "id": "HI013",
+      "name": "Ceramide"
+    },
+    {
+      "id": "HI014",
+      "name": "Azeclair"
+    },
+    {
+      "id": "HI015",
+      "name": "Tea Tree Oil"
+    },
+    {
+      "id": "HI016",
+      "name": "Vitamin E"
+    },
+    {
+      "id": "HI017",
+      "name": "BHA"
+    },
+    {
+      "id": "HI018",
+      "name": "Witch Hazel Extract"
+    },
+    {
+      "id": "HI019",
+      "name": "Aloe Vera Extract"
+    },
+    {
+      "id": "HI020",
+      "name": "Zinc Gluconate"
+    },
+    {
+      "id": "HI021",
+      "name": "Epi-On"
+    },
+    {
+      "id": "HI022",
+      "name": "Derma Treat Actives"
+    },
+    {
+      "id": "HI023",
+      "name": "SPF 15"
+    },
+    {
+      "id": "HI024",
+      "name": "Willowherb Extract"
+    },
+    {
+      "id": "HI025",
+      "name": "Centella Asiatica"
+    },
+    {
+      "id": "HI026",
+      "name": "Panthenol"
+    },
+    {
+      "id": "HI027",
+      "name": "Mild AHA"
+    },
+    {
+      "id": "HI028",
+      "name": "Bakuchiol"
+    },
+    {
+      "id": "HI029",
+      "name": "Peptide"
+    },
+    {
+      "id": "HI030",
+      "name": "Beta Glucan"
+    },
+    {
+      "id": "HI031",
+      "name": "Vegan Squalane"
+    },
+    {
+      "id": "HI032",
+      "name": "Microcapsule Retinol"
+    },
+    {
+      "id": "HI033",
+      "name": "Peptide Matrixyl"
+    },
+    {
+      "id": "HI034",
+      "name": "Bisabolol"
+    },
+    {
+      "id": "HI035",
+      "name": "SPF 35 PA+++"
+    },
+    {
+      "id": "HI036",
+      "name": "Pentavitin"
+    },
+    {
+      "id": "HI037",
+      "name": "Rose Oil"
+    },
+    {
+      "id": "HI038",
+      "name": "Rose Water"
+    },
+    {
+      "id": "HI039",
+      "name": "Antioxidant"
+    },
+    {
+      "id": "HI040",
+      "name": "Bio Hyaluronic Acid"
+    },
+    {
+      "id": "HI041",
+      "name": "14x Hyaluronic Acid"
+    },
+    {
+      "id": "HI042",
+      "name": "Hydra β-Glucan"
+    },
+    {
+      "id": "HI043",
+      "name": "Advanced Niacinamide"
+    },
+    {
+      "id": "HI044",
+      "name": "Micellar Technology"
+    },
+    {
+      "id": "HI045",
+      "name": "Pure Botanical Oils"
+    },
+    {
+      "id": "HI046",
+      "name": "Pure Non-Soap Formula"
+    },
+    {
+      "id": "HI047",
+      "name": "Creamy Whip Technology"
+    },
+    {
+      "id": "HI048",
+      "name": "Sustainable Exfoliant"
+    },
+    {
+      "id": "HI049",
+      "name": "Mineral Clay"
+    },
+    {
+      "id": "HI050",
+      "name": "pH Balance Formula"
+    },
+    {
+      "id": "HI051",
+      "name": "SPF 30 PA+++"
+    },
+    {
+      "id": "HI052",
+      "name": "UV Filter"
+    },
+    {
+      "id": "HI053",
+      "name": "Licorice Extract"
+    },
+    {
+      "id": "HI054",
+      "name": "Hi-Grade Vitamin C"
+    },
+    {
+      "id": "HI055",
+      "name": "Active Moist Complex"
+    },
+    {
+      "id": "HI056",
+      "name": "Dense Whip Particles"
+    },
+    {
+      "id": "HI057",
+      "name": "Microclay Particles"
+    },
+    {
+      "id": "HI058",
+      "name": "Triple Moisturizing Agent"
+    },
+    {
+      "id": "HI059",
+      "name": "Triple Moisturizing Factor"
+    },
+    {
+      "id": "HI060",
+      "name": "Biosaccharide"
+    },
+    {
+      "id": "HI061",
+      "name": "Moistprime Technology"
+    },
+    {
+      "id": "HI062",
+      "name": "SPF 15 PA++"
+    },
+    {
+      "id": "HI063",
+      "name": "Moistlock Complex"
+    },
+    {
+      "id": "HI064",
+      "name": "5x Vitamin C"
+    },
+    {
+      "id": "HI065",
+      "name": "Silvervine"
+    },
+    {
+      "id": "HI066",
+      "name": "Seaweed Extract"
+    },
+    {
+      "id": "HI067",
+      "name": "Triple Hydrating"
+    },
+    {
+      "id": "HI068",
+      "name": "Advanced Dermaclear"
+    },
+    {
+      "id": "HI069",
+      "name": "100% Aloe Vera Extract"
+    },
+    {
+      "id": "HI070",
+      "name": "Hydramild Aloe Vera Extract"
+    },
+    {
+      "id": "HI071",
+      "name": "Vitamin C"
+    },
+    {
+      "id": "HI072",
+      "name": "Luminescene"
+    },
+    {
+      "id": "HI073",
+      "name": "SPF 50 PA++++"
+    },
+    {
+      "id": "HI074",
+      "name": "Raykami"
+    },
+    {
+      "id": "HI075",
+      "name": "Collagen Peptide"
+    },
+    {
+      "id": "HI076",
+      "name": "Bera Mineral"
+    },
+    {
+      "id": "HI077",
+      "name": "Aqua Power Technology"
+    },
+    {
+      "id": "HI078",
+      "name": "Broad Spectrum Protection"
+    },
+    {
+      "id": "HI079",
+      "name": "Vitamin B3"
+    },
+    {
+      "id": "HI080",
+      "name": "Vitamin B4"
+    },
+    {
+      "id": "HI081",
+      "name": "Bright Peptide"
+    },
+    {
+      "id": "HI082",
+      "name": "Heartleaf"
+    },
+    {
+      "id": "HI083",
+      "name": "Uji Matcha Kyoto"
+    },
+    {
+      "id": "HI084",
+      "name": "Oat"
+    },
+    {
+      "id": "HI085",
+      "name": "Neutrazen"
+    },
+    {
+      "id": "HI086",
+      "name": "Madecassoside"
+    },
+    {
+      "id": "HI087",
+      "name": "Biomimetic Ceramide"
+    },
+    {
+      "id": "HI088",
+      "name": "Biomimetic Peptide"
+    },
+    {
+      "id": "HI089",
+      "name": "Hyaluronic Acid"
+    },
+    {
+      "id": "HI090",
+      "name": "Pore & Oil Balancing Powder"
+    },
+    {
+      "id": "HI091",
+      "name": "Zinc Oxide"
+    },
+    {
+      "id": "HI092",
+      "name": "Titanium Dioxide"
+    },
+    {
+      "id": "HI093",
+      "name": "Hydra β-Glucan"
+    },
+    {
+      "id": "HI094",
+      "name": "Nano-Hyaluron"
+    },
+    {
+      "id": "HI095",
+      "name": "Cica"
+    }
+  ],
+  "goals": [
+    {
+      "id": "A9",
+      "text": "Kulit lebih cerah"
+    },
+    {
+      "id": "B9",
+      "text": "Lebih lembap"
+    },
+    {
+      "id": "C9",
+      "text": "Kulit lebih sehat"
+    },
+    {
+      "id": "D9",
+      "text": "Mengurangi jerawat"
+    },
+    {
+      "id": "E9",
+      "text": "Melindungi kulit"
+    },
+    {
+      "id": "F9",
+      "text": "Simple & praktis"
+    },
+    {
+      "id": "G9",
+      "text": "Routine yang affordable"
+    }
+  ]
+}
